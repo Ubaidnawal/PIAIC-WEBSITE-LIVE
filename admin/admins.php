@@ -10,19 +10,28 @@ $page_title = 'Admin Management';
 
 // Handle status toggle
 if (isset($_GET['toggle_status']) && isset($_GET['id'])) {
-    $target_id = (int)$_GET['id'];
-    // Cannot toggle own status
-    if ($target_id === (int)$_SESSION['admin_id']) {
-        $_SESSION['error_message'] = 'You cannot change your own status.';
+    if (!csrf_verify($_GET['token'] ?? null)) {
+        $_SESSION['error_message'] = 'Invalid security token. Please try again.';
     } else {
-        $stmt = $pdo->prepare("SELECT status FROM admins WHERE id = ?");
-        $stmt->execute([$target_id]);
-        $target = $stmt->fetch();
-        if ($target) {
-            $new_status = $target['status'] === 'Active' ? 'Inactive' : 'Active';
-            $stmt = $pdo->prepare("UPDATE admins SET status = ? WHERE id = ?");
-            $stmt->execute([$new_status, $target_id]);
-            $_SESSION['success_message'] = 'Admin status updated successfully.';
+        $target_id = (int)$_GET['id'];
+        // Cannot toggle own status
+        if ($target_id === (int)$_SESSION['admin_id']) {
+            $_SESSION['error_message'] = 'You cannot change your own status.';
+        } else {
+            $stmt = $pdo->prepare("SELECT role, status FROM admins WHERE id = ?");
+            $stmt->execute([$target_id]);
+            $target = $stmt->fetch();
+            if ($target) {
+                $new_status = $target['status'] === 'Active' ? 'Inactive' : 'Active';
+                // Cannot deactivate the last active Super Admin
+                if ($target['role'] === 'Super Admin' && $new_status === 'Inactive' && is_last_active_super_admin($pdo, $target_id)) {
+                    $_SESSION['error_message'] = 'You cannot deactivate the last active Super Admin.';
+                } else {
+                    $stmt = $pdo->prepare("UPDATE admins SET status = ? WHERE id = ?");
+                    $stmt->execute([$new_status, $target_id]);
+                    $_SESSION['success_message'] = 'Admin status updated successfully.';
+                }
+            }
         }
     }
     header('Location: admins.php');
@@ -31,14 +40,26 @@ if (isset($_GET['toggle_status']) && isset($_GET['id'])) {
 
 // Handle delete admin
 if (isset($_GET['delete']) && isset($_GET['id'])) {
-    $target_id = (int)$_GET['id'];
-    // Cannot delete self
-    if ($target_id === (int)$_SESSION['admin_id']) {
-        $_SESSION['error_message'] = 'You cannot delete your own account.';
+    if (!csrf_verify($_GET['token'] ?? null)) {
+        $_SESSION['error_message'] = 'Invalid security token. Please try again.';
     } else {
-        $stmt = $pdo->prepare("DELETE FROM admins WHERE id = ?");
-        $stmt->execute([$target_id]);
-        $_SESSION['success_message'] = 'Admin deleted successfully.';
+        $target_id = (int)$_GET['id'];
+        // Cannot delete self
+        if ($target_id === (int)$_SESSION['admin_id']) {
+            $_SESSION['error_message'] = 'You cannot delete your own account.';
+        } else {
+            $stmt = $pdo->prepare("SELECT role, status FROM admins WHERE id = ?");
+            $stmt->execute([$target_id]);
+            $target = $stmt->fetch();
+            // Cannot delete the last active Super Admin
+            if ($target && $target['role'] === 'Super Admin' && $target['status'] === 'Active' && is_last_active_super_admin($pdo, $target_id)) {
+                $_SESSION['error_message'] = 'You cannot delete the last active Super Admin.';
+            } else {
+                $stmt = $pdo->prepare("DELETE FROM admins WHERE id = ?");
+                $stmt->execute([$target_id]);
+                $_SESSION['success_message'] = 'Admin deleted successfully.';
+            }
+        }
     }
     header('Location: admins.php');
     exit;
@@ -85,7 +106,7 @@ include 'includes/header.php';
                     <td data-label="ID"><?= $admin['id'] ?></td>
                     <td data-label="Username"><?= htmlspecialchars($admin['username']) ?></td>
                     <td data-label="Role">
-                        <span class="badge bg-<?= $admin['role'] === 'Super Admin' ? 'danger' : ($admin['role'] === 'Admin' ? 'primary' : ($admin['role'] === 'Manager' ? 'warning' : 'secondary')) ?>">
+                        <span class="badge bg-<?= role_badge_class($admin['role']) ?>">
                             <?= htmlspecialchars($admin['role']) ?>
                         </span>
                     </td>
@@ -99,11 +120,11 @@ include 'includes/header.php';
                         <div class="action-btns">
                             <a href="edit-admin.php?id=<?= $admin['id'] ?>" class="btn btn-sm btn-warning">Edit</a>
                             <?php if ((int)$admin['id'] !== (int)$_SESSION['admin_id']): ?>
-                                <a href="admins.php?toggle_status=1&id=<?= $admin['id'] ?>" class="btn btn-sm <?= $admin['status'] === 'Active' ? 'btn-dark' : 'btn-success' ?>"
+                                <a href="admins.php?toggle_status=1&id=<?= $admin['id'] ?>&token=<?= csrf_token() ?>" class="btn btn-sm <?= $admin['status'] === 'Active' ? 'btn-dark' : 'btn-success' ?>"
                                    onclick="return confirm('Toggle status for <?= htmlspecialchars(addslashes($admin['username'])) ?>?')">
                                     <?= $admin['status'] === 'Active' ? 'Deactivate' : 'Activate' ?>
                                 </a>
-                                <a href="admins.php?delete=1&id=<?= $admin['id'] ?>" class="btn btn-sm btn-danger"
+                                <a href="admins.php?delete=1&id=<?= $admin['id'] ?>&token=<?= csrf_token() ?>" class="btn btn-sm btn-danger"
                                    onclick="return confirm('Delete admin <?= htmlspecialchars(addslashes($admin['username'])) ?>? This cannot be undone.')">Delete</a>
                             <?php else: ?>
                                 <span class="badge bg-info">You</span>

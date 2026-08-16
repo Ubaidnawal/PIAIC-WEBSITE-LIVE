@@ -1,34 +1,6 @@
 <?php
-
 include 'header.php';
 ?>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
@@ -902,14 +874,12 @@ include 'header.php';
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: FRESH FACEBOOK
-            ========================================= -->
+            <!-- CARD 1: FRESH FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> Fresh</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Fresh Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Fresh Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Fresh Facebook Accounts</em></h3>
@@ -942,19 +912,17 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 2: PVA FACEBOOK
-            ========================================= -->
+            <!-- CARD 2: PVA FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-hot"><i class="fas fa-fire"></i> PVA</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="PVA Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="PVA Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>PVA Facebook Accounts</em></h3>
                         <p class="short-desc"><em>Phone verified Facebook accounts with high trust score</em></p>
-                        <h5><em>2012 - 2020  year</em></h5>
+                        <h5><em>2012 - 2020 year</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(215 reviews)</span>
@@ -982,19 +950,17 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 3: AGED FACEBOOK
-            ========================================= -->
+            <!-- CARD 3: AGED FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-crown"></i> Aged</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Aged Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Aged Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Aged Facebook Accounts</em></h3>
                         <p class="short-desc"><em>10+ year old Facebook profiles with established history</em></p>
-                        <h5><em>2012 - 2020  year</em></h5>
+                        <h5><em>2012 - 2020 year</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(178 reviews)</span>
@@ -1022,14 +988,12 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 4: BUSINESS FACEBOOK
-            ========================================= -->
+            <!-- CARD 4: BUSINESS FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-briefcase"></i> Business</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Business Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Business Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Business Facebook Accounts</em></h3>
@@ -1115,7 +1079,7 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/facebook.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/facebook.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -1504,7 +1468,7 @@ include 'header.php';
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)

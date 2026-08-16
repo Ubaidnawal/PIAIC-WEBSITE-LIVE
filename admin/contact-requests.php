@@ -4,6 +4,8 @@ require_once 'includes/db.php';
 require_once 'includes/permissions.php';
 $page_title = 'Contact Requests';
 
+require_role(1);
+
 // ── Search & Filters ──
 $search       = isset($_GET['search']) ? trim($_GET['search']) : '';
 $status_filter = isset($_GET['status']) ? $_GET['status'] : '';
@@ -56,16 +58,7 @@ $stmt = $pdo->prepare($data_sql);
 $stmt->execute($data_params);
 $requests = $stmt->fetchAll();
 
-// ── Status badge helper ──
-function status_badge(string $status): string {
-    return match ($status) {
-        'Pending'     => 'bg-warning text-dark',
-        'In Progress' => 'bg-info text-dark',
-        'Resolved'    => 'bg-success',
-        'Closed'      => 'bg-secondary',
-        default       => 'bg-secondary',
-    };
-}
+// ── Status badge helper (defined centrally in includes/permissions.php) ──
 
 include 'includes/header.php';
 ?>
@@ -140,17 +133,17 @@ include 'includes/header.php';
                             <a href="contact-request-details.php?id=<?= (int)$r['id'] ?>" class="btn btn-sm btn-info"><i class="fas fa-eye"></i></a>
                             <?php if (has_role(2)): ?>
                                 <?php if ($r['status'] !== 'In Progress'): ?>
-                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=In Progress" class="btn btn-sm btn-warning" title="Mark In Progress"><i class="fas fa-spinner"></i></a>
+                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=In Progress&token=<?= csrf_token() ?>" class="btn btn-sm btn-warning" title="Mark In Progress"><i class="fas fa-spinner"></i></a>
                                 <?php endif; ?>
                                 <?php if ($r['status'] !== 'Resolved'): ?>
-                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=Resolved" class="btn btn-sm btn-success" title="Resolve"><i class="fas fa-check"></i></a>
+                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=Resolved&token=<?= csrf_token() ?>" class="btn btn-sm btn-success" title="Resolve"><i class="fas fa-check"></i></a>
                                 <?php endif; ?>
                                 <?php if ($r['status'] !== 'Closed'): ?>
-                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=Closed" class="btn btn-sm btn-secondary" title="Close"><i class="fas fa-times"></i></a>
+                                <a href="update-contact-status.php?id=<?= (int)$r['id'] ?>&status=Closed&token=<?= csrf_token() ?>" class="btn btn-sm btn-secondary" title="Close"><i class="fas fa-times"></i></a>
                                 <?php endif; ?>
                             <?php endif; ?>
                             <?php if (has_role(3)): ?>
-                            <a href="delete-contact.php?id=<?= (int)$r['id'] ?>" class="btn btn-sm btn-dark" onclick="return confirm('Delete this contact request permanently?')" title="Delete"><i class="fas fa-trash"></i></a>
+                            <a href="delete-contact.php?id=<?= (int)$r['id'] ?>&token=<?= csrf_token() ?>" class="btn btn-sm btn-dark" onclick="return confirm('Delete this contact request permanently?')" title="Delete"><i class="fas fa-trash"></i></a>
                             <?php endif; ?>
                         </div>
                     </td>

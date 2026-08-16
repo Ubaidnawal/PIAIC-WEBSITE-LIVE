@@ -186,15 +186,6 @@ $query = isset($_GET['q']) ? trim($_GET['q']) : '';
                 return false;
             });
         } else {
-
-        if ($query) {
-            $q = strtolower($query);
-            $results = array_filter($all_products, function($p) use ($q) {
-                return strpos(strtolower($p['name']), $q) !== false
-                    || strpos(strtolower($p['cat']), $q) !== false
-                    || strpos(strtolower($p['desc']), $q) !== false;
-            });
-        } else {
             $results = $all_products;
         }
         ?>

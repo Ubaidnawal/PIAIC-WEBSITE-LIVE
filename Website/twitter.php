@@ -1,34 +1,6 @@
 <?php
-
 include 'header.php';
 ?>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
@@ -110,7 +82,7 @@ include 'header.php';
             <!-- Type 1: Fresh Twitter -->
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
                 <div class="gmail-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">Ã°Å¸â€ â€¢</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-plus-circle"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Fresh Twitter Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Brand new accounts, ready for immediate use</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -124,7 +96,7 @@ include 'header.php';
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="150">
                 <div class="gmail-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:2px solid #023b45; position:relative;">
                     <div style="position:absolute; top:-10px; right:20px; background:#023b45; color:white; font-size:0.6rem; font-weight:700; padding:3px 12px; border-radius:20px; text-transform:uppercase;">Popular</div>
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">Accountas</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-phone-alt"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">PVA Twitter Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Phone Verified Accounts with maximum security</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -137,7 +109,7 @@ include 'header.php';
             <!-- Type 3: Aged Twitter -->
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
                 <div class="gmail-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">Ã°Å¸â€œÅ“</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-calendar-alt"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Aged Twitter Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">2+ year old accounts with established history</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -898,20 +870,18 @@ include 'header.php';
         <div class="section-head" data-aos="fade-up">
             <div class="section-badge"><i class="fas fa-crown"></i> Elite Marketplace</div>
             <h2 class="section-title-head"><em>Premium Social Accounts</em></h2>
-            <p class="section-sub-head"><em>Fresh, verified &amp; instantly delivered Ã¢â‚¬â€ trusted by 15k+ creators worldwide</em></p>
+            <p class="section-sub-head"><em>Fresh, verified &amp; instantly delivered — trusted by 15k+ creators worldwide</em></p>
         </div>
 
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: FRESH FACEBOOK
-            ========================================= -->
+            <!-- CARD 1: FRESH TWITTER -->
             <div class="col" data-product-id="twitter">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> Fresh</div>
                     <div class="card-top-image">
-                        <img src="../Image/twitter.jpg" alt="Fresh Twitter Accounts">
+                        <img src="../Image/twitter.jpg" alt="Fresh Twitter Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Fresh Twitter Accounts</em></h3>
@@ -926,7 +896,7 @@ include 'header.php';
                             <span class="discount-badge">-25%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock Ã¢â‚¬â€ <strong>320</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>320</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Instant Access</div>
@@ -943,14 +913,12 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 2: PVA FACEBOOK
-            ========================================= -->
+            <!-- CARD 2: PVA TWITTER -->
             <div class="col" data-product-id="twitter">
                 <div class="attract-card">
                     <div class="badge-extra badge-hot"><i class="fas fa-fire"></i> PVA</div>
                     <div class="card-top-image">
-                        <img src="../Image/twitter.jpg" alt="PVA Twitter Accounts">
+                        <img src="../Image/twitter.jpg" alt="PVA Twitter Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>PVA Twitter Accounts</em></h3>
@@ -966,7 +934,7 @@ include 'header.php';
                             <span class="discount-badge">-29%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 100 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock Ã¢â‚¬â€ <strong>180</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>180</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Phone Verified</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> High Trust Score</div>
@@ -983,14 +951,12 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 3: AGED FACEBOOK
-            ========================================= -->
+            <!-- CARD 3: AGED TWITTER -->
             <div class="col" data-product-id="twitter">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-crown"></i> Aged</div>
                     <div class="card-top-image">
-                        <img src="../Image/twitter.jpg" alt="Aged Twitter Accounts">
+                        <img src="../Image/twitter.jpg" alt="Aged Twitter Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Aged Twitter Accounts</em></h3>
@@ -1006,7 +972,7 @@ include 'header.php';
                             <span class="discount-badge">-35%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 300 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock Ã¢â‚¬â€ <strong>95</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>95</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Aged Profiles</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Activity History</div>
@@ -1023,14 +989,12 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 4: BUSINESS FACEBOOK
-            ========================================= -->
+            <!-- CARD 4: BUSINESS TWITTER -->
             <div class="col" data-product-id="twitter">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-briefcase"></i> Business</div>
                     <div class="card-top-image">
-                        <img src="../Image/twitter.jpg" alt="Business Twitter Accounts">
+                        <img src="../Image/twitter.jpg" alt="Business Twitter Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Business Twitter Accounts</em></h3>
@@ -1046,7 +1010,7 @@ include 'header.php';
                             <span class="discount-badge">-45%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 500 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock Ã¢â‚¬â€ <strong>55</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>55</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Business Ready</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Manager Role</div>
@@ -1116,10 +1080,10 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/twitter.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/twitter.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
-                                <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> Ã¢Ëœâ€¦</span>
+                                <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> <i class="fas fa-star" style="color:#f5b042;"></i></span>
                                 <span class="badge" style="background:#B7A08B; color:#023b45; padding:0.4rem 1rem;"><i class="fas fa-comment me-1"></i> <span id="detailReviews">128</span> reviews</span>
                                 <span class="badge" style="background:#27ae60; color:white; padding:0.4rem 1rem;"><i class="fas fa-check-circle me-1"></i> In Stock</span>
                             </div>
@@ -1379,7 +1343,7 @@ include 'header.php';
                                 stars[i].className = 'fas fa-star';
                             }
                         }
-                        showToast('Ã¢Â­Â You rated this product ' + index + ' stars! Thank you.');
+                        showToast('<i class="fas fa-star" style="color:#f5b042;"></i> You rated this product ' + index + ' stars! Thank you.');
                     });
                 });
             });
@@ -1425,7 +1389,7 @@ include 'header.php';
                         this.classList.add('success');
                         this.innerHTML =
                             `<i class="fas fa-check"></i> <span class="cart-text">Added!</span>`;
-                        showToast('Ã°Å¸â€ºâ€™ ' + name + ' added to cart successfully!');
+                        showToast(name + ' added to cart successfully!');
 
                         setTimeout(() => {
                             this.classList.remove('success');
@@ -1470,7 +1434,7 @@ include 'header.php';
                     if (priceEl) modalProductPrice.textContent = priceEl.textContent.trim();
                     if (oldPriceEl) modalOldPrice.textContent = oldPriceEl.textContent.trim();
                     if (discountEl) modalDiscount.textContent = discountEl.textContent.trim();
-                    if (qtyEl) modalProductTitle.textContent = (titleEl ? titleEl.textContent.trim() : 'Package') + ' Ã¢â‚¬â€ ' + qtyEl.textContent.trim();
+                    if (qtyEl) modalProductTitle.textContent = (titleEl ? titleEl.textContent.trim() : 'Package') + ' — ' + qtyEl.textContent.trim();
                     if (stockEl) modalStock.textContent = stockEl.textContent.trim();
 
                     var detailFeatures = document.getElementById('detailFeaturesList');
@@ -1498,14 +1462,14 @@ include 'header.php';
                 });
             });
 
-            // Modal Add to Cart Ã¢â‚¬â€ calls server, updates counter
+            // Modal Add to Cart — calls server, updates counter
             document.getElementById('modalAddToCartBtn').addEventListener('click', function() {
                 const name = document.getElementById('detailProductName')?.textContent || '';
                 const priceText = document.getElementById('detailProductPrice')?.textContent || '0';
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)
@@ -1557,7 +1521,7 @@ include 'header.php';
                         const percent = max > 0 ? (countVal / max * 100) : 0;
                         barsHTML += `
                             <div class="distro-bar">
-                                <span class="distro-label">${i} Ã¢Ëœâ€¦</span>
+                                <span class="distro-label">${i} <i class="fas fa-star" style="color:#f5b042;"></i></span>
                                 <div class="bar-bg"><div class="bar-fill" style="width:${percent}%;"></div></div>
                                 <span class="distro-percent">${countVal}</span>
                             </div>
@@ -1581,7 +1545,7 @@ include 'header.php';
                                         <span style="color:#023b45; opacity:0.5; font-size:0.7rem;">${r.country}</span>
                                         <span style="color:#023b45; opacity:0.4; font-size:0.7rem; margin-left:auto;">${formattedDate}</span>
                                     </div>
-                                    <div class="text-warning mb-1">${'Ã¢Ëœâ€¦'.repeat(r.rating)}${'Ã¢Ëœâ€ '.repeat(5 - r.rating)}</div>
+                                    <div class="text-warning mb-1">${'<i class="fas fa-star" style="color:#f5b042;"></i>'.repeat(r.rating)}${'<i class="fas fa-star" style="color:#ddd;"></i>'.repeat(5 - r.rating)}</div>
                                     <div style="color:#023b45; opacity:0.8; font-size:0.9rem;">${r.text}</div>
                                 </div>
                             </div>
@@ -1632,49 +1596,49 @@ include 'header.php';
         <div class="gmail-why-grid row g-4" data-aos="fade-up" data-aos-delay="100">
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã¢Â­Â</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">High Quality Accounts</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">All accounts manually tested and verified</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã°Å¸â€œÅ¾</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-phone-alt"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Phone Verified</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">PVA accounts with real phone verification</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã¢Å¡Â¡</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-bolt"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Instant Delivery</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Receive accounts within minutes of ordering</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="250">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã°Å¸â€â€™</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-lock"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Secure Access</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Bank-level security for all accounts</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã°Å¸â€œÂ¦</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-box"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Bulk Orders</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Volume discounts for large orders</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="350">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã°Å¸â€â€ž</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-sync-alt"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Fast Replacement</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">24-hour replacement guarantee</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
                 <div class="gmail-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">Ã°Å¸â€™Â¬</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;"><i class="fas fa-comment-dots"></i></div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Premium Support</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">24/7 expert customer service</p>
                 </div>
@@ -1896,7 +1860,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United States</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Best Twitter accounts I've ever purchased. Quality outstanding and delivery was instant."</p>
                 </div>
             </div>
@@ -1909,7 +1873,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United Kingdom</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great service! The aged Twitter accounts work perfectly for my business needs."</p>
                 </div>
             </div>
@@ -1922,7 +1886,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Canada</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"excellent quality Twitter accounts. The support team is very responsive and helpful."</p>
                 </div>
             </div>
@@ -1935,7 +1899,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Spain</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Fast delivery and premium quality accounts. Perfect for my marketing campaigns."</p>
                 </div>
             </div>
@@ -1948,7 +1912,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Australia</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Highly recommended! The aged Twitter accounts have great reputation and work perfectly."</p>
                 </div>
             </div>
@@ -1961,7 +1925,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Singapore</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great value for money. The accounts are high quality and service is professional."</p>
                 </div>
             </div>
@@ -1974,7 +1938,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United States</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"The best Twitter account provider I've found. Quality is consistently excellent."</p>
                 </div>
             </div>
@@ -1987,7 +1951,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United Kingdom</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Amazing service! They helped me with a bulk order and everything went smoothly."</p>
                 </div>
             </div>
@@ -2000,7 +1964,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Mexico</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"excellent quality Twitter accounts. Will definitely order again for my business."</p>
                 </div>
             </div>
@@ -2013,7 +1977,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">UAE</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦Ã¢Ëœâ€¦</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;"><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great Twitter accounts for business use. The support team is very professional."</p>
                 </div>
             </div>
@@ -2042,31 +2006,31 @@ include 'header.php';
         <div class="gmail-trust-grid row g-4" data-aos="fade-up" data-aos-delay="100">
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
                 <div class="gmail-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">Ã°Å¸â€â€™</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;"><i class="fas fa-lock"></i></div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Secure Transactions</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
                 <div class="gmail-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">Ã¢Å“â€¦</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;"><i class="fas fa-check-circle"></i></div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Verified Quality</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
                 <div class="gmail-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">Ã°Å¸â€ºÂ¡Ã¯Â¸Â</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;"><i class="fas fa-shield-alt"></i></div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Customer Protection</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
                 <div class="gmail-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">Ã¢Â­Â</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;"><i class="fas fa-star" style="color:#f5b042;"></i></div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Trusted Service</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
                 <div class="gmail-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">Ã¢Å¡Â¡</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;"><i class="fas fa-bolt"></i></div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Fast Delivery</div>
                 </div>
             </div>
@@ -2343,7 +2307,7 @@ include 'header.php';
         }
     }
 
-    /* â”€â”€ Scrollbar fix â”€â”€ */
+    /* Scrollbar fix */
     .gmail-hero-master-nexus,
     .gmail-hero-master-nexus * {
         overflow-x: hidden !important;
@@ -2498,7 +2462,7 @@ include 'header.php';
             });
         });
         
-        console.log('Ã¢Å“â€¦ Premium Twitter Accounts Page loaded successfully.');
+        console.log('<i class="fas fa-check-circle"></i> Premium Twitter Accounts Page loaded successfully.');
     })();
 </script>
 <?php

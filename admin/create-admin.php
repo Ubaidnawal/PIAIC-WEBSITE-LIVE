@@ -18,7 +18,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $role = $_POST['role'] ?? 'Staff';
 
     // Validate
-    if (empty($username) || empty($password) || empty($confirm)) {
+    if (!csrf_verify($_POST['csrf_token'] ?? null)) {
+        $error = 'Invalid security token. Please reload the page and try again.';
+    } elseif (empty($username) || empty($password) || empty($confirm)) {
         $error = 'All fields are required.';
     } elseif (!preg_match('/^[a-zA-Z0-9_]{3,50}$/', $username)) {
         $error = 'Username must be 3-50 characters (letters, numbers, underscores only).';
@@ -58,6 +60,7 @@ include 'includes/header.php';
         <?php endif; ?>
 
         <form method="POST">
+            <?= csrf_field() ?>
             <div class="mb-3">
                 <label class="form-label">Username</label>
                 <input type="text" name="username" class="form-control" required

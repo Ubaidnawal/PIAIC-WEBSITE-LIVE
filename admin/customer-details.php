@@ -1,6 +1,8 @@
 <?php
 require_once 'includes/auth.php';
 require_once 'includes/db.php';
+require_once 'includes/permissions.php';
+require_role(1);
 $email = $_GET['email'] ?? '';
 $stmt = $pdo->prepare("SELECT * FROM orders WHERE email = ? ORDER BY created_at DESC");
 $stmt->execute([$email]);

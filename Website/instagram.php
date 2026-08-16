@@ -1,34 +1,6 @@
-﻿<?php
-
+<?php
 include 'header.php';
 ?>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
@@ -251,7 +223,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> Fresh</div>
                     <div class="card-top-image">
-                        <img src="../Image/instagram.jpg" alt="Instagram Accounts">
+                        <img src="../Image/instagram.jpg" alt="Instagram Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Fresh Instagram Accounts</em></h3>
@@ -288,12 +260,12 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-hot"><i class="fas fa-fire"></i> PVA</div>
                     <div class="card-top-image">
-                        <img src="../Image/instagram.jpg" alt="PVA Instagram Accounts">
+                        <img src="../Image/instagram.jpg" alt="PVA Instagram Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>PVA Instagram Accounts</em></h3>
                         <p class="short-desc"><em>Phone verified Instagram accounts with high trust score</em></p>
-                        <h5><em>1-3 months Old </em></h5>
+                        <h5><em>1-3 months Old</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="instagram"></div>
                             <span class="rating-count" data-product="instagram">(142 reviews)</span>
@@ -325,11 +297,11 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-crown"></i> Aged</div>
                     <div class="card-top-image">
-                        <img src="../Image/instagram.jpg" alt="Aged Instagram Accounts">
+                        <img src="../Image/instagram.jpg" alt="Aged Instagram Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Aged Instagram Accounts</em></h3>
-                        <p class="short-desc"><em> Instagram profiles with established history</em></p>
+                        <p class="short-desc"><em>Instagram profiles with established history</em></p>
                         <h5><em>Fresh Account</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="instagram"></div>
@@ -362,7 +334,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-briefcase"></i> Business</div>
                     <div class="card-top-image">
-                        <img src="../Image/instagram.jpg" alt="Business Instagram Accounts">
+                        <img src="../Image/instagram.jpg" alt="Business Instagram Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Business Instagram Accounts</em></h3>
@@ -448,7 +420,7 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/instagram.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/instagram.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -560,7 +532,7 @@ include 'header.php';
             document.getElementById("modalAddToCartBtn").addEventListener("click", function() {
                 const n = mN?.textContent || "", pt = mP?.textContent || "0", pp = parseFloat(pt.replace(/[^0-9.]/g, ""));
                 if (!n || !pp || pp <= 0) { showToast("Invalid product data.", "error"); return; }
-                fetch("/Gmail Website/ajax/add_to_cart.php", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "id=modal_" + encodeURIComponent(n.toLowerCase().replace(/\s+/g, "_")) + "&name=" + encodeURIComponent(n) + "&price=" + encodeURIComponent(pp) })
+                fetch("ajax/add_to_cart.php", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "id=modal_" + encodeURIComponent(n.toLowerCase().replace(/\s+/g, "_")) + "&name=" + encodeURIComponent(n) + "&price=" + encodeURIComponent(pp) })
                 .then(r => r.json()).then(d => { if (d.success) { showToast(d.message); if (d.cart_count !== undefined) { document.querySelectorAll(".cart-counter").forEach(c => { c.textContent = d.cart_count; c.classList.toggle("visible", d.cart_count > 0); }); } const m = bootstrap.Modal.getInstance(document.getElementById("productDetailModal")); if (m) m.hide(); } else { showToast(d.message || "Error adding product.", "error"); } })
                 .catch(() => showToast("Network error. Please try again.", "error"));
             });

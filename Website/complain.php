@@ -38,15 +38,8 @@ $countries = [
     'United Kingdom', 'United States', 'Uruguay', 'Uzbekistan', 'Vanuatu',
     'Vatican City', 'Venezuela', 'Vietnam', 'Yemen', 'Zambia', 'Zimbabwe'
 ];
+include 'header.php';
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Easy Complaint & Replacement | PVA Accounts</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
         /* (Your existing CSS – keep as it is) */
         * {
@@ -302,6 +295,49 @@ $countries = [
             .track-input-group { flex-direction: column; gap: 12px; }
             #trackOrderId { width: 100%; min-width: auto; }
         }
+        @media (max-width: 480px) {
+            .container { padding: 0 12px; }
+            section { padding: 30px 0; }
+            .section-title { font-size: 1.3rem; }
+            .hero-heading { font-size: 1.4rem !important; }
+            .hero-description { font-size: 0.85rem; padding: 0 5px; max-width: 100% !important; }
+            .hero-badge { padding: 4px 12px !important; font-size: 0.7rem !important; }
+            .card { padding: 16px; border-radius: 16px !important; max-width: 100% !important; }
+            .form-grid { gap: 12px; }
+            .form-group label { font-size: 0.82rem; }
+            .form-group input, .form-group select, .form-group textarea { font-size: 0.85rem; padding: 9px 12px; }
+            .radio-group { gap: 10px; flex-wrap: wrap; }
+            .radio-group label { font-size: 0.85rem; }
+            .timeline { gap: 6px; }
+            .timeline-step { min-width: 50px; }
+            .step-icon { width: 32px; height: 32px; font-size: 0.75rem; }
+            .step-label { font-size: 0.6rem; }
+            .policy-card i { font-size: 1.6rem; }
+            .policy-card h4 { font-size: 0.95rem; }
+            .policy-card p { font-size: 0.8rem; }
+            .support-grid { gap: 12px; }
+            .btn-primary, .btn-outline { padding: 8px 16px; font-size: 0.82rem; }
+            .faq-question { font-size: 0.82rem; padding: 12px 0; }
+            .faq-answer { font-size: 0.8rem; }
+            #trackOrderId { min-width: auto !important; width: 100% !important; }
+            .track-input-group { flex-direction: column; gap: 10px; }
+            .track-input-group .btn { width: 100%; }
+            .hero-badges-wrap { gap: 8px !important; }
+            .hero-badges-wrap span { padding: 4px 12px !important; font-size: 0.75rem !important; }
+            .how-steps { flex-direction: column; gap: 16px; }
+            .how-step { max-width: 100%; padding: 16px !important; }
+            .support-card { padding: 16px !important; }
+            .support-card i { font-size: 1.5rem !important; }
+            .support-card h4 { font-size: 0.95rem !important; }
+            .support-card p { font-size: 0.8rem !important; }
+            .section-subtitle { font-size: 0.9rem; padding: 0 8px; }
+            .policy-card { padding: 16px !important; }
+            .form-grid .full-width { grid-column: 1; }
+            input, select, textarea, .form-control { font-size: 16px !important; }
+            [style*="max-width: 900px"] { max-width: 100% !important; }
+            [style*="max-width: 700px"] { max-width: 100% !important; }
+            [style*="max-width: 650px"] { max-width: 100% !important; }
+        }
         @media (min-width: 768px) and (max-width: 1024px) {
             .container { padding: 0 24px; }
             .section-title { font-size: 1.9rem; }
@@ -334,18 +370,13 @@ $countries = [
             padding-left: 20px;
         }
     </style>
-</head>
-<body>
-
-<!-- Include Header -->
-<?php include 'header.php'; ?>
 
 <!-- Hero section -->
 <section style="padding-bottom: 0;">
     <div class="container" style="text-align: center;">
         <em><h1 class="hero-heading" style="font-size: 2.8rem; font-weight: 800; color: var(--primary);">Complaint & <span style="color: var(--secondary);">Replacement Center</span></h1></em>
         <p class="hero-description" style="font-size: 1.1rem; max-width: 650px; margin: 16px auto;">Wrong account? Login issue? We're here to help. Submit your request and our team will solve it within 24 hours.</p>
-        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 24px;">
+        <div class="hero-badges-wrap" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 24px;">
             <span style="background: white; padding: 6px 18px; border-radius: 40px; box-shadow: var(--shadow);"><i class="fas fa-clock" style="color: var(--secondary);"></i> 24h Replacement</span>
             <span style="background: white; padding: 6px 18px; border-radius: 40px; box-shadow: var(--shadow);"><i class="fas fa-bolt" style="color: var(--secondary);"></i> Fast Response</span>
             <span style="background: white; padding: 6px 18px; border-radius: 40px; box-shadow: var(--shadow);"><i class="fas fa-lock" style="color: var(--secondary);"></i> Secure Process</span>

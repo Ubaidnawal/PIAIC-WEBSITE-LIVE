@@ -4,6 +4,8 @@ require_once 'includes/db.php';
 require_once 'includes/permissions.php';
 $page_title = 'Products';
 
+require_role(1);
+
 $products = $pdo->query("SELECT * FROM products ORDER BY created_at DESC")->fetchAll();
 
 include 'includes/header.php';
@@ -29,7 +31,7 @@ include 'includes/header.php';
                 <div class="action-btns">
                     <?php if (has_role(3)): ?>
                     <a href="edit-product.php?id=<?= $p['id'] ?>" class="btn btn-sm btn-warning">Edit</a>
-                    <a href="delete-product.php?id=<?= $p['id'] ?>" class="btn btn-sm btn-danger" onclick="return confirm('Delete?')">Delete</a>
+                    <a href="delete-product.php?id=<?= $p['id'] ?>&token=<?= csrf_token() ?>" class="btn btn-sm btn-danger" onclick="return confirm('Delete this product?')">Delete</a>
                     <?php else: ?>
                     <span class="badge bg-secondary">View Only</span>
                     <?php endif; ?>

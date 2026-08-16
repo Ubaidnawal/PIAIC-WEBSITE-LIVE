@@ -14,6 +14,14 @@ define('SESSION_ABSOLUTE_LIMIT',   28800); //  8 hours absolute max from login
 
 // ── 3. Start session ──
 if (session_status() === PHP_SESSION_NONE) {
+    session_set_cookie_params([
+        'lifetime' => 0,
+        'path'     => '/',
+        'domain'   => '',
+        'secure'   => !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off',
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
     session_start();
 }
 

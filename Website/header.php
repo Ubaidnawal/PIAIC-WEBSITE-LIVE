@@ -6,13 +6,50 @@ $cart_count = 0;
 if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
     $cart_count = array_sum(array_column($_SESSION['cart'], 'quantity'));
 }
+require_once __DIR__ . '/seo.php';
+$__seo = pva_page_seo();
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>LuxeHaven | Modern Premium Navbar</title>
+
+  <!-- ===== SEO: title, description, keywords, canonical ===== -->
+  <title><?= htmlspecialchars($__seo['title']) ?></title>
+  <meta name="description" content="<?= htmlspecialchars($__seo['description']) ?>">
+  <meta name="keywords" content="<?= htmlspecialchars($__seo['keywords']) ?>">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="<?= htmlspecialchars($__seo['url']) ?>">
+
+  <!-- ===== SEO: Open Graph (Facebook) ===== -->
+  <meta property="og:type" content="<?= htmlspecialchars($__seo['type']) ?>">
+  <meta property="og:site_name" content="<?= PVA_BRAND ?>">
+  <meta property="og:title" content="<?= htmlspecialchars($__seo['title']) ?>">
+  <meta property="og:description" content="<?= htmlspecialchars($__seo['description']) ?>">
+  <meta property="og:url" content="<?= htmlspecialchars($__seo['url']) ?>">
+  <meta property="og:image" content="<?= htmlspecialchars($__seo['image']) ?>">
+  <meta property="og:locale" content="en_US">
+
+  <!-- ===== SEO: Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?= htmlspecialchars($__seo['title']) ?>">
+  <meta name="twitter:description" content="<?= htmlspecialchars($__seo['description']) ?>">
+  <meta name="twitter:image" content="<?= htmlspecialchars($__seo['image']) ?>">
+
+  <!-- ===== SEO: favicon + web manifest ===== -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#023b45">
+
+  <!-- ===== Performance: preconnect to CDN origins ===== -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+
+  <!-- ===== SEO: Schema.org JSON-LD ===== -->
+  <?= pva_json_ld($__seo) ?>
 
   <!-- Libraries -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -30,6 +67,18 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
       font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
     }
     a { text-decoration: none; }
+
+    /* SEO heading preservation: keeps original heading size when an extra
+       top-level heading is converted to a second-level heading. */
+    h2.seo-h1 {
+      font-size: var(--bs-h1-font-size, calc(1.375rem + 1.5vw)) !important;
+    }
+    @media (max-width: 576px) {
+      h2.seo-h1 { font-size: clamp(1.5rem, 6vw, 2rem) !important; }
+    }
+    @media (max-width: 480px) {
+      h2.seo-h1 { font-size: clamp(1.5rem, 7vw, 2rem) !important; }
+    }
 
     /* ===== TOP BAR (thin black strip) ===== */
     .top-bar {
@@ -520,24 +569,23 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
 
     <!-- Desktop Nav Links — perfectly centered with flex:1 -->
     <div class="desktop-nav">
-      <a href="index.php" class=" ms-5 nav-link" data-nav="home"><em>Home</em></a>
-      <a href="about.php" class=" ms-2 nav-link" data-nav="about"><em>About</em></a>
-      <a href="services.php" class=" ms-2 nav-link" data-nav="services"><em>Services</em></a>
+      <a href="index.php" class=" ms-5 nav-link" data-nav="home"><em data-i18n="nav.home">Home</em></a>
+      <a href="about.php" class=" ms-2 nav-link" data-nav="about"><em data-i18n="nav.about">About</em></a>
+      <a href="services.php" class=" ms-2 nav-link" data-nav="services"><em data-i18n="nav.services">Services</em></a>
 
       <!-- Accounts Dropdown -->
       <div class="dropdown-wrap" id="desktopDropdownWrap">
         <a href="#" class=" ms-2 nav-link" id="desktopPackagesLink">
-          <em>Accounts</em> <i class="fa-solid fa-chevron-down ms-1"></i>
+          <em data-i18n="nav.accounts">Accounts</em> <i class="fa-solid fa-chevron-down ms-1"></i>
         </a>
         <div class="dropdown-menu-custom" id="desktopPackagesMenu">
-          <a href="gmail.php" class="dropdown-item-custom"><i class="fa-regular fa-compass me-2"></i><em>Gmail Accounts</em></a>
-          <a href="facebook.php" class="dropdown-item-custom"><i class="fa-regular fa-sun me-2"></i><em>Facebook Accounts</em></a>
-          <a href="instagram.php" class="dropdown-item-custom"><i class="fa-regular fa-mountain me-2"></i><em>Instagram Accounts</em></a>
-          <a href="twitter.php" class="dropdown-item-custom"><i class="fa-regular fa-champagne-glasses me-2"></i><em>Twitter Accounts</em></a>
-          <a href="telegram.php" class="dropdown-item-custom"><i class="fa-regular fa-paper-plane me-2"></i><em>Telegram Accounts</em></a>
-          <a href="outlook.php" class="dropdown-item-custom"><i class="fa-regular fa-paper-plane me-2"></i><em>Outlook Accounts</em></a>
-          <a href="threads.php" class="dropdown-item-custom"><i class="fa-regular fa-at me-2"></i><em>Threads Accounts</em></a>
-          <a href="tiktok.php" class="dropdown-item-custom"><i class="fa-brands fa-tiktok me-2"></i><em>TikTok Accounts</em></a>
+          <a href="gmail.php" class="dropdown-item-custom"><i class="fa-regular fa-compass me-2"></i><em data-i18n="nav.gmail_accounts">Gmail Accounts</em></a>
+          <a href="facebook.php" class="dropdown-item-custom"><i class="fa-regular fa-sun me-2"></i><em data-i18n="nav.facebook_accounts">Facebook Accounts</em></a>
+          <a href="instagram.php" class="dropdown-item-custom"><i class="fa-regular fa-mountain me-2"></i><em data-i18n="nav.instagram_accounts">Instagram Accounts</em></a>
+          <a href="twitter.php" class="dropdown-item-custom"><i class="fa-regular fa-champagne-glasses me-2"></i><em data-i18n="nav.twitter_accounts">Twitter Accounts</em></a>
+          <a href="outlook.php" class="dropdown-item-custom"><i class="fa-regular fa-paper-plane me-2"></i><em data-i18n="nav.outlook_accounts">Outlook Accounts</em></a>
+          <a href="threads.php" class="dropdown-item-custom"><i class="fa-regular fa-at me-2"></i><em data-i18n="nav.threads_accounts">Threads Accounts</em></a>
+          <a href="tiktok.php" class="dropdown-item-custom"><i class="fa-brands fa-tiktok me-2"></i><em data-i18n="nav.tiktok_accounts">TikTok Accounts</em></a>
         </div>
       </div>
       <style>
@@ -547,15 +595,15 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
 }          
       </style>
 
-      <a href="complain.php" class=" ms-2 nav-link" data-nav="complain"><em>Complain</em></a>
-      <a href="contact.php" class="ms-2 nav-link" data-nav="contact"><em>Contact</em></a>
+      <a href="complain.php" class=" ms-2 nav-link" data-nav="complain"><em data-i18n="nav.complain">Complain</em></a>
+      <a href="contact.php" class="ms-2 nav-link" data-nav="contact"><em data-i18n="nav.contact">Contact</em></a>
     </div>
 
     <!-- Right Actions (Desktop) -->
     <div class="right-actions">
       <div class="search-wrap">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" placeholder="Search..." id="globalSearch">
+        <input type="text"  placeholder="Search..." id="globalSearch">
       </div>
       <a href="cart.php" class="cart-btn">
         <i class="fa-solid fa-cart-shopping"></i>
@@ -585,25 +633,25 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
         <input type="text" placeholder="Search..." id="mobileSearch">
       </div>
 
-      <a href="index.php" class="mob-link" data-mob-nav="home">Home</a>
-      <a href="about.php" class="mob-link" data-mob-nav="about">About</a>
-      <a href="services.php" class="mob-link" data-mob-nav="services">Services</a>
+      <a href="index.php" class="mob-link" data-mob-nav="home"><span data-i18n="nav.home">Home</span></a>
+      <a href="about.php" class="mob-link" data-mob-nav="about"><span data-i18n="nav.about">About</span></a>
+      <a href="services.php" class="mob-link" data-mob-nav="services"><span data-i18n="nav.services">Services</span></a>
 
       <div class="mob-link mob-dropdown-header" id="mobilePackagesHeader">
-        Accounts <i class="fa-solid fa-chevron-down" id="mobileChevron"></i>
+        <span data-i18n="nav.accounts">Accounts</span> <i class="fa-solid fa-chevron-down" id="mobileChevron"></i>
       </div>
       <div class="mob-dropdown-items" id="mobilePackagesItems">
-        <a href="gmail.php" class="mob-dropdown-item"><i class="fa-regular fa-compass me-2"></i> Gmail Accounts</a>
-        <a href="facebook.php" class="mob-dropdown-item"><i class="fa-regular fa-sun me-2"></i> Facebook Accounts</a>
-        <a href="instagram.php" class="mob-dropdown-item"><i class="fa-regular fa-mountain me-2"></i> Instagram Accounts</a>
-        <a href="twitter.php" class="mob-dropdown-item"><i class="fa-regular fa-champagne-glasses me-2"></i> Twitter Accounts</a>
-        <a href="telegram.php" class="mob-dropdown-item"><i class="fa-regular fa-paper-plane me-2"></i> Telegram Accounts</a>
-        <a href="threads.php" class="mob-dropdown-item"><i class="fa-regular fa-at me-2"></i> Threads Accounts</a>
-        <a href="tiktok.php" class="mob-dropdown-item"><i class="fa-brands fa-tiktok me-2"></i> TikTok Accounts</a>
+        <a href="gmail.php" class="mob-dropdown-item"><i class="fa-regular fa-compass me-2"></i> <span data-i18n="nav.gmail_accounts">Gmail Accounts</span></a>
+        <a href="facebook.php" class="mob-dropdown-item"><i class="fa-regular fa-sun me-2"></i> <span data-i18n="nav.facebook_accounts">Facebook Accounts</span></a>
+        <a href="instagram.php" class="mob-dropdown-item"><i class="fa-regular fa-mountain me-2"></i> <span data-i18n="nav.instagram_accounts">Instagram Accounts</span></a>
+        <a href="twitter.php" class="mob-dropdown-item"><i class="fa-regular fa-champagne-glasses me-2"></i> <span data-i18n="nav.twitter_accounts">Twitter Accounts</span></a>
+        <a href="telegram.php" class="mob-dropdown-item"><i class="fa-regular fa-paper-plane me-2"></i> <span data-i18n="nav.telegram_accounts">Telegram Accounts</span></a>
+        <a href="threads.php" class="mob-dropdown-item"><i class="fa-regular fa-at me-2"></i> <span data-i18n="nav.threads_accounts">Threads Accounts</span></a>
+        <a href="tiktok.php" class="mob-dropdown-item"><i class="fa-brands fa-tiktok me-2"></i> <span data-i18n="nav.tiktok_accounts">TikTok Accounts</span></a>
       </div>
 
-      <a href="complain.php" class="mob-link" data-mob-nav="complain">Complain</a>
-      <a href="contact.php" class="mob-link" data-mob-nav="contact">Contact</a>
+      <a href="complain.php" class="mob-link" data-mob-nav="complain"><span data-i18n="nav.complain">Complain</span></a>
+      <a href="contact.php" class="mob-link" data-mob-nav="contact"><span data-i18n="nav.contact">Contact</span></a>
     </div>
   </div>
 </nav>
@@ -848,7 +896,7 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
 })();
 </script>
 
-<script src="../assets/js/cart.js?v=2"></script>
+<script src="../assets/js/cart.js?v=3"></script>
 
 </body>
 </html>

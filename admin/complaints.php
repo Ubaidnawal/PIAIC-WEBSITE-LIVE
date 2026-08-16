@@ -4,6 +4,8 @@ require_once 'includes/db.php';
 require_once 'includes/permissions.php';
 $page_title = 'Complaints';
 
+require_role(1);
+
 $search = isset($_GET['search']) ? trim($_GET['search']) : '';
 $status_filter = isset($_GET['status']) ? $_GET['status'] : '';
 
@@ -54,18 +56,18 @@ include 'includes/header.php';
                     <td data-label="Email"><?= htmlspecialchars($c['email']) ?></td>
                     <td data-label="Order ID"><?= htmlspecialchars($c['order_id']) ?></td>
                     <td data-label="Type"><?= htmlspecialchars($c['complaint_type']) ?></td>
-                    <td data-label="Status"><span class="badge bg-<?= $c['status'] == 'Pending' ? 'warning' : ($c['status'] == 'In Progress' ? 'info' : ($c['status'] == 'Resolved' ? 'success' : 'danger')) ?>"><?= $c['status'] ?></span></td>
+                    <td data-label="Status"><span class="badge bg-<?= $c['status'] == 'Pending' ? 'warning' : ($c['status'] == 'In Progress' ? 'info' : ($c['status'] == 'Resolved' ? 'success' : 'danger')) ?>"><?= htmlspecialchars($c['status']) ?></span></td>
                     <td data-label="Date"><?= date('d-m-Y', strtotime($c['created_at'])) ?></td>
                     <td data-label="Actions">
                         <div class="action-btns">
                             <a href="complaint-details.php?id=<?= $c['id'] ?>" class="btn btn-sm btn-info">View</a>
                             <?php if (has_role(2)): ?>
-                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=In Progress" class="btn btn-sm btn-warning">In Progress</a>
-                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=Resolved" class="btn btn-sm btn-success">Resolve</a>
-                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=Rejected" class="btn btn-sm btn-danger">Reject</a>
+                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=In Progress&token=<?= csrf_token() ?>" class="btn btn-sm btn-warning">In Progress</a>
+                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=Resolved&token=<?= csrf_token() ?>" class="btn btn-sm btn-success">Resolve</a>
+                            <a href="update-complaint-status.php?id=<?= $c['id'] ?>&status=Rejected&token=<?= csrf_token() ?>" class="btn btn-sm btn-danger">Reject</a>
                             <?php endif; ?>
                             <?php if (has_role(3)): ?>
-                            <a href="delete-complaint.php?id=<?= $c['id'] ?>" class="btn btn-sm btn-dark" onclick="return confirm('Delete this complaint?')">Delete</a>
+                            <a href="delete-complaint.php?id=<?= $c['id'] ?>&token=<?= csrf_token() ?>" class="btn btn-sm btn-dark" onclick="return confirm('Delete this complaint?')">Delete</a>
                             <?php endif; ?>
                         </div>
                     </td>

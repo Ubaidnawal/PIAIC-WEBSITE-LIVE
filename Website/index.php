@@ -1,35 +1,17 @@
 <?php
-
 include 'header.php';
 ?>
 
+<!-- Premium Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
+<!-- GSAP & ScrollTrigger & CustomEase -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
 
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- Three.js for 3D Background Effects -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
     <style>
         body{
@@ -383,16 +365,16 @@ background: white;
         <div class="slides-quantum" id="quantumSlides">
             <!-- Slide 1 - Quantum Realm -->
             <div class="slide-quantum active" data-index="0">
-                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_bml1d9bml1d9bml1.png');"></div>
+                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_bml1d9bml1d9bml1.webp');"></div>
                 <div class="neural-overlay"></div>
                 <div class="container h-100 d-flex align-items-center">
                     <div class="row w-100 justify-content-start ms-lg-5">
                         <div class="col-12 col-md-8 col-lg-6">
                             <div class="holo-card">
-                                <div class="quantum-badge reveal-quantum">QUANTUM REALM</div>
-                                <h1 class="quantum-heading reveal-quantum">Dimensional<br><span style="background: linear-gradient(135deg, #B7A08B, #FEFAF7); -webkit-background-clip: text;">Elegance</span></h1>
-                                <p class="quantum-text reveal-quantum">Step into a dimension where luxury transcends reality. Experience the fusion of art, technology, and timeless sophistication.</p>
-                                <button class="neural-btn reveal-quantum">ENTER QUANTUM <i class="fas fa-angle-double-right"></i></button>
+                                <div class="quantum-badge reveal-quantum" data-i18n="hero.slide1_badge">QUANTUM REALM</div>
+                                <h2 class="quantum-heading reveal-quantum"><span data-i18n="hero.slide1_heading_1">Dimensional</span><br><span style="background: linear-gradient(135deg, #B7A08B, #FEFAF7); -webkit-background-clip: text;">Elegance</span></h2>
+                                <p class="quantum-text reveal-quantum" data-i18n="hero.slide1_text">Step into a dimension where luxury transcends reality. Experience the fusion of art, technology, and timeless sophistication.</p>
+                                <button class="neural-btn reveal-quantum"><span data-i18n="hero.slide1_btn">ENTER QUANTUM</span> <i class="fas fa-angle-double-right"></i></button>
                             </div>
                         </div>
                     </div>
@@ -401,16 +383,16 @@ background: white;
 
             <!-- Slide 2 - Holographic Dreams -->
             <div class="slide-quantum" data-index="1">
-                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_cmy0tdcmy0tdcmy0.png');"></div>
+                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_cmy0tdcmy0tdcmy0.webp');"></div>
                 <div class="neural-overlay"></div>
                 <div class="container h-100 d-flex align-items-center">
                     <div class="row w-100 justify-content-end me-lg-5">
                         <div class="col-12 col-md-8 col-lg-6 text-end">
                             <div class="holo-card text-start">
-                                <div class="quantum-badge reveal-quantum">HOLOGRAPHIC VISIONS</div>
-                                <h1 class="quantum-heading reveal-quantum">Infinite<br><span style="background: linear-gradient(135deg, #FEFAF7, #B7A08B); -webkit-background-clip: text;">Possibilities</span></h1>
-                                <p class="quantum-text reveal-quantum">Where holographic dreams meet tangible reality. Redefining the boundaries of premium living.</p>
-                                <button class="neural-btn reveal-quantum">EXPLORE INFINITY <i class="fas fa-angle-double-right"></i></button>
+                                <div class="quantum-badge reveal-quantum" data-i18n="hero.slide2_badge">HOLOGRAPHIC VISIONS</div>
+                                <h2 class="quantum-heading reveal-quantum"><span data-i18n="hero.slide2_heading_1">Infinite</span><br><span style="background: linear-gradient(135deg, #FEFAF7, #B7A08B); -webkit-background-clip: text;">Possibilities</span></h2>
+                                <p class="quantum-text reveal-quantum" data-i18n="hero.slide2_text">Where holographic dreams meet tangible reality. Redefining the boundaries of premium living.</p>
+                                <button class="neural-btn reveal-quantum"><span data-i18n="hero.slide2_btn">EXPLORE INFINITY</span> <i class="fas fa-angle-double-right"></i></button>
                             </div>
                         </div>
                     </div>
@@ -419,16 +401,16 @@ background: white;
 
             <!-- Slide 3 - Neural Luxury -->
             <div class="slide-quantum" data-index="2">
-                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_60k6hk60k6hk60k6.png');"></div>
+                <div class="holographic-bg" style="background-image: url('Gemini_Generated_Image_60k6hk60k6hk60k6.webp');"></div>
                 <div class="neural-overlay"></div>
                 <div class="container h-100 d-flex align-items-center">
                     <div class="row w-100 justify-content-center">
                         <div class="col-12 col-md-8 col-lg-6 text-center">
                             <div class="holo-card">
-                                <div class="quantum-badge reveal-quantum">NEURAL LUXURY</div>
-                                <h1 class="quantum-heading reveal-quantum">Future<br><span style="background: linear-gradient(135deg, #B7A08B, #FEFAF7); -webkit-background-clip: text;">Awakens</span></h1>
-                                <p class="quantum-text reveal-quantum">Neural interfaces meet classical elegance. The pinnacle of tomorrow's luxury experience awaits.</p>
-                                <button class="neural-btn reveal-quantum">AWAKEN NOW <i class="fas fa-angle-double-right"></i></button>
+                                <div class="quantum-badge reveal-quantum" data-i18n="hero.slide3_badge">NEURAL LUXURY</div>
+                                <h2 class="quantum-heading reveal-quantum"><span data-i18n="hero.slide3_heading_1">Future</span><br><span style="background: linear-gradient(135deg, #B7A08B, #FEFAF7); -webkit-background-clip: text;">Awakens</span></h2>
+                                <p class="quantum-text reveal-quantum" data-i18n="hero.slide3_text">Neural interfaces meet classical elegance. The pinnacle of tomorrow's luxury experience awaits.</p>
+                                <button class="neural-btn reveal-quantum"><span data-i18n="hero.slide3_btn">AWAKEN NOW</span> <i class="fas fa-angle-double-right"></i></button>
                             </div>
                         </div>
                     </div>
@@ -468,7 +450,7 @@ background: white;
 <!-- features -->
 <div class="bg-white">
 
-<center><H1><em><B>Our Feauters</B></em></H1></center>
+<center><h2 class="seo-h1"><em><B data-i18n="feature.title">Our Feauters</B></em></h2></center>
   <style>
         :root {
             --card-radius: 18px;
@@ -777,7 +759,7 @@ background: white;
 </div>
 <!-- headings Accounts -->
 
-<center class="bg-white"><h1><em>More_Accounts</em></h1></center>
+<center class="bg-white"><h2 class="seo-h1"><em data-i18n="section.more_accounts">More_Accounts</em></h2></center>
 <!-- proudts cars -->
 
 <div class="bg-white">
@@ -1465,279 +1447,17 @@ background: white;
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: GMAIL
-            ========================================= -->
-            <div class="col" data-product-id="gmail">
-                <div class="attract-card">
-                    <div class="badge-extra badge-best"><i class="fas fa-star"></i> 25% Off</div>
-                    <div class="card-top-image">
-                        <img src="../Image/gmail.jpg" alt="Gmail Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Gmail Accounts</em></h3>
-                        <p class="short-desc"><em>Premium GSuite ready, aged profiles, instant access</em></p>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="gmail"></div>
-                            <span class="rating-count" data-product="gmail">(128 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>5</span>
-                            <span class="old-price">$14</span>
-                            <span class="discount-badge">-25 OFF%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 10 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Secure Login</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fast Delivery</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Quality</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> 24H Replacement</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Gmail Accounts"><i class="fas fa-eye"></i> Details</button>
-                           <a href="add_to_cart.php"> <button class="btn-gradient-cart addCartBtn" data-name="Gmail Accounts" data-price="40"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<?php
+require_once __DIR__ . '/../includes/db_connect.php';
+require_once __DIR__ . '/../includes/product_renderer.php';
+$stmt = $pdo->query("SELECT * FROM products WHERE status = 'Active' AND page = 'home' ORDER BY sort_order ASC LIMIT 6");
+$all_products = $stmt->fetchAll();
+echo render_product_grid($all_products);
+?>
 
-            <!-- =========================================
-            CARD 2: FACEBOOK
-            ========================================= -->
-            <div class="col" data-product-id="facebook">
-                <div class="attract-card">
-                    <div class="badge-extra badge-hot"><i class="fas fa-fire"></i> Hot Deal</div>
-                    <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Facebook Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Facebook Accounts</em></h3>
-                        <p class="short-desc"><em>Aged profiles, activity history, ready for ads &amp; business</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="facebook"></div>
-                            <span class="rating-count" data-product="facebook">(215 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>9</span>
-                            <span class="old-price">$15</span>
-                            <span class="discount-badge">-20%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>180</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Profiles</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Business Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Available</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Activity History</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Trust Score</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Facebook Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Facebook Accounts" data-price="50"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <!-- =========================================
-            CARD 3: INSTAGRAM
-            ========================================= -->
-            <div class="col" data-product-id="instagram">
-                <div class="attract-card">
-                    <div class="badge-extra badge-prem"><i class="fas fa-crown"></i> Premium</div>
-                    <div class="card-top-image">
-                        <img src="../Image/instagram.jpg" alt="Instagram Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Instagram Accounts</em></h3>
-                        <p class="short-desc"><em>High engagement, real followers potential, profile ready</em></p>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="instagram"></div>
-                            <span class="rating-count" data-product="instagram">(189 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>9</span>
-                            <span class="old-price">$16</span>
-                            <span class="discount-badge">-22%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>156</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> PVA Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Marketing Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Purchase</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Real Followers</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Profile Picture</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Instagram Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Instagram Accounts" data-price="50"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <!-- =========================================
-            CARD 4: TWITTER X
-            ========================================= -->
-            <div class="col" data-product-id="twitter">
-                <div class="attract-card">
-                    <div class="badge-extra badge-trend"><i class="fas fa-arrow-trend-up"></i> Trending</div>
-                    <div class="card-top-image">
-                        <img src="../Image/twitter.jpg" alt="Twitter X Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Twitter (X) Accounts</em></h3>
-                        <p class="short-desc"><em>Established accounts with email access, perfect for brand</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="twitter"></div>
-                            <span class="rating-count" data-product="twitter">(156 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>35</span>
-                            <span class="old-price">$45</span>
-                            <span class="discount-badge">-20%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>98</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Profiles</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Marketing Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Orders</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Engagement Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Email Access</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Twitter X Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Twitter X Accounts" data-price="50"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <!-- =========================================
-            CARD 5: TIKTOK
-            ========================================= -->
-            <div class="col" data-product-id="tiktok">
-                <div class="attract-card">
-                    <div class="badge-extra badge-new"><i class="fas fa-sparkles"></i> New</div>
-                    <div class="card-top-image">
-                        <img src="../Image/tiktoke.jpg" alt="TikTok Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>TikTok Accounts</em></h3>
-                        <p class="short-desc"><em>Viral-ready profiles, high engagement potential, verified</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="tiktok"></div>
-                            <span class="rating-count" data-product="tiktok">(94 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>35</span>
-                            <span class="old-price">$50</span>
-                            <span class="discount-badge">-25%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>67</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> PVA Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Profiles</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Engagement</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Viral Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Email Access</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Orders</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="TikTok Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="TikTok Accounts" data-price="60"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-<!-- outlook -->
-             <div class="col" data-product-id="outlook">
-                <div class="attract-card">
-                    <div class="badge-extra badge-trend"><i class="fas fa-arrow-trend-up"></i> Trending</div>
-                    <div class="card-top-image">
-                        <img src="../Image/outlook.jpg" alt="Outlook Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Outlook Accounts</em></h3>
-                        <p class="short-desc"><em>Established accounts with email access, perfect for brand</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="outlook"></div>
-                            <span class="rating-count" data-product="outlook">(156 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>9</span>
-                            <span class="old-price">$15</span>
-                            <span class="discount-badge">-16%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>98</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Profiles</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Marketing Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Orders</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Engagement Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Email Access</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Outlook Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Outlook Accounts" data-price="50"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-<!-- threads -->
-             <div class="col" data-product-id="threads">
-                <div class="attract-card">
-                    <div class="badge-extra badge-trend"><i class="fas fa-arrow-trend-up"></i> Trending</div>
-                    <div class="card-top-image">
-                        <img src="../Image/threads.png" alt="Threads Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Threads Accounts</em></h3>
-                        <p class="short-desc"><em>Established accounts with email access, perfect for brand</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="threads"></div>
-                            <span class="rating-count" data-product="threads">(156 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>9</span>
-                            <span class="old-price">$16</span>
-                            <span class="discount-badge">-20%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>98</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Aged Profiles</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Marketing Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Bulk Orders</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Engagement Ready</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Email Access</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Threads Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Threads Accounts" data-price="50"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-   
 
         </div>
     </div>
@@ -1792,7 +1512,7 @@ background: white;
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/gmail.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/gmail.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -2225,7 +1945,7 @@ background: white;
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)
@@ -2353,7 +2073,7 @@ background: white;
         <div class="map-visual-wrapper row g-4 align-items-center" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-8">
                 <div class="map-svg-container" style="background:white; border-radius:24px; padding:1rem; box-shadow:0 8px 25px rgba(0,0,0,0.05);">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f5f0eb' rx='16'/%3E%3Cpath d='M200,100 Q300,80 400,120 Q500,160 600,100 Q700,40 750,150 Q780,250 700,320 Q600,380 500,350 Q400,320 300,360 Q200,400 150,350 Q100,300 150,220 Q200,140 200,100Z' fill='%23B7A08B' opacity='0.3'/%3E%3Ccircle cx='300' cy='200' r='40' fill='%23023b45' opacity='0.6'/%3E%3Ctext x='270' y='210' font-family='Inter' font-size='18' fill='white' font-weight='700'%3E10K%3C/text%3E%3Ccircle cx='500' cy='180' r='35' fill='%23023b45' opacity='0.5'/%3E%3Ctext x='475' y='190' font-family='Inter' font-size='16' fill='white' font-weight='700'%3E8K%3C/text%3E%3Ccircle cx='650' cy='250' r='30' fill='%23023b45' opacity='0.4'/%3E%3Ctext x='630' y='260' font-family='Inter' font-size='14' fill='white' font-weight='700'%3E5K%3C/text%3E%3Ccircle cx='150' cy='280' r='25' fill='%23023b45' opacity='0.4'/%3E%3Ctext x='135' y='290' font-family='Inter' font-size='14' fill='white' font-weight='700'%3E3K%3C/text%3E%3Ctext x='50' y='420' font-family='Inter' font-size='14' fill='%23023b45' opacity='0.6'%3E*%20Approximate%20active%20customers%3C/text%3E%3C/svg%3E" alt="World Map Coverage" style="width:100%; height:auto; display:block;">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f5f0eb' rx='16'/%3E%3Cpath d='M200,100 Q300,80 400,120 Q500,160 600,100 Q700,40 750,150 Q780,250 700,320 Q600,380 500,350 Q400,320 300,360 Q200,400 150,350 Q100,300 150,220 Q200,140 200,100Z' fill='%23B7A08B' opacity='0.3'/%3E%3Ccircle cx='300' cy='200' r='40' fill='%23023b45' opacity='0.6'/%3E%3Ctext x='270' y='210' font-family='Inter' font-size='18' fill='white' font-weight='700'%3E10K%3C/text%3E%3Ccircle cx='500' cy='180' r='35' fill='%23023b45' opacity='0.5'/%3E%3Ctext x='475' y='190' font-family='Inter' font-size='16' fill='white' font-weight='700'%3E8K%3C/text%3E%3Ccircle cx='650' cy='250' r='30' fill='%23023b45' opacity='0.4'/%3E%3Ctext x='630' y='260' font-family='Inter' font-size='14' fill='white' font-weight='700'%3E5K%3C/text%3E%3Ccircle cx='150' cy='280' r='25' fill='%23023b45' opacity='0.4'/%3E%3Ctext x='135' y='290' font-family='Inter' font-size='14' fill='white' font-weight='700'%3E3K%3C/text%3E%3Ctext x='50' y='420' font-family='Inter' font-size='14' fill='%23023b45' opacity='0.6'%3E*%20Approximate%20active%20customers%3C/text%3E%3C/svg%3E" alt="World Map Coverage" style="width:100%; height:auto; display:block;" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-lg-4">
@@ -3750,9 +3470,9 @@ background: white;
       <div class="attract-card">
         <div class="badge-extra badge-best"><i class="fas fa-fire me-1"></i> Best Seller</div>
         <div class="card-top-image">
-            <img src="pexels-brettjordan-5417844(1).jpg" alt="Instagram Accounts">
+            <img src="pexels-brettjordan-5417844(1).jpg" alt="Instagram Accounts" loading="lazy" decoding="async">
           <!-- <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 400'%3E%3Crect width='1200' height='400' fill='%23023b45'/%3E%3Ccircle cx='200' cy='200' r='80' fill='%23EA4335' opacity='0.9'/%3E%3Ccircle cx='500' cy='200' r='80' fill='%234285F4' opacity='0.9'/%3E%3Ccircle cx='800' cy='200' r='80' fill='%2334A853' opacity='0.9'/%3E%3Ccircle cx='1100' cy='200' r='80' fill='%23FBBC05' opacity='0.9'/%3E%3Ctext x='600' y='320' font-family='Arial' font-size='48' fill='white' text-anchor='middle' font-weight='bold'%3EGMAIL%3C/text%3E%3C/svg%3E"
-               alt="Gmail Accounts Banner"> -->
+               alt="Gmail Accounts Banner" loading="lazy" decoding="async"> -->
         <!-- </div>
         <div class="card-content">
           <h3 class="card-title"><em>Gmail Accounts</em></h3>
@@ -3784,7 +3504,7 @@ background: white;
       <div class="attract-card">
         <div class="badge-extra badge-hot"><i class="fas fa-bolt me-1"></i> Hot Deal</div>
         <div class="card-top-image">
-            <img src="pexels-brettjordan-5426402(1).jpg" alt="Instagram Accounts">
+            <img src="pexels-brettjordan-5426402(1).jpg" alt="Instagram Accounts" loading="lazy" decoding="async">
         </div>
         <div class="card-content">
           <h3 class="card-title"><em>Facebook Accounts</em></h3>
@@ -3816,7 +3536,7 @@ background: white;
       <div class="attract-card">
         <div class="badge-extra badge-prem"><i class="fas fa-gem me-1"></i> Premium</div>
         <div class="card-top-image">
-            <img src="pexels-brettjordan-5426401(1).jpg" alt="Instagram Accounts">
+            <img src="pexels-brettjordan-5426401(1).jpg" alt="Instagram Accounts" loading="lazy" decoding="async">
        
         </div>
         <div class="card-content">
@@ -3849,7 +3569,7 @@ background: white;
       <div class="attract-card">
         <div class="badge-extra" style="background: linear-gradient(105deg, #1f6e7a, #023b45); color:white;"><i class="fas fa-check-double me-1"></i> Verified</div>
         <div class="card-top-image">
-<img src="pexels-brettjordan-5417837(1).jpg" alt="Instagram Accounts">
+<img src="pexels-brettjordan-5417837(1).jpg" alt="Instagram Accounts" loading="lazy" decoding="async">
         
         </div>
         <div class="card-content">
@@ -4465,7 +4185,7 @@ background: white;
         // Button Ripple Effect
         document.querySelectorAll('.neural-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
-                e.preventDefault();
+                // Ripple effect (do not block link default behavior)
                 const ripple = document.createElement('span');
                 ripple.style.position = 'absolute';
                 ripple.style.borderRadius = '50%';
@@ -4494,8 +4214,10 @@ background: white;
         document.addEventListener('mousemove', (e) => {
             const x = (e.clientX / window.innerWidth - 0.5) * 0.02;
             const y = (e.clientY / window.innerHeight - 0.5) * 0.02;
-            particlesMesh.rotation.x += y * 0.02;
-            particlesMesh.rotation.y += x * 0.02;
+            if (typeof particlesMesh !== 'undefined' && particlesMesh) {
+                particlesMesh.rotation.x += y * 0.02;
+                particlesMesh.rotation.y += x * 0.02;
+            }
         });
     </script>
 
@@ -4510,15 +4232,12 @@ background: white;
 </style>
 
 <script>
-  if(whatsapp) whatsapp.addEventListener('input', function() { formatPhoneNumber(whatsapp); });
-
+  if (typeof whatsapp !== 'undefined' && whatsapp) {
+    whatsapp.addEventListener('input', function() { formatPhoneNumber(whatsapp); });
+  }
 </script>
 
 <?php
-
 include 'footer.php';
-
 ?>
-</body>
-</html>
 

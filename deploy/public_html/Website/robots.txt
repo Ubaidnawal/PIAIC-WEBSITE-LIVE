@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ajax/
+Disallow: /includes/
+Disallow: /add_to_cart.php
+Disallow: /remove_from_cart.php
+Disallow: /update_cart.php
+Disallow: /submit_contact.php
+Disallow: /submit_complaint.php
+Disallow: /search.php?*
+
+# NOTE: For production, update the Sitemap URL to your real domain.
+Sitemap: http://localhost/Gmail%20Website/Website/sitemap.php

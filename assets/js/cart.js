@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const productId = productName.toLowerCase().replace(/\s+/g, '_') + '_' + Date.now();
 
-        fetch('/Gmail Website/ajax/add_to_cart.php', {
+        fetch('ajax/add_to_cart.php', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
             body: `id=${encodeURIComponent(productId)}&name=${encodeURIComponent(productName)}&price=${encodeURIComponent(productPrice)}`
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            fetch('/Gmail Website/ajax/add_to_cart.php', {
+            fetch('ajax/add_to_cart.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                 body: `id=${encodeURIComponent(productId)}&name=${encodeURIComponent(productName)}&price=${encodeURIComponent(productPrice)}`
@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const newQty = parseInt(this.value) || 1;
             if (newQty < 1) { this.value = 1; return; }
 
-            fetch('/Gmail Website/ajax/update_cart.php', {
+            fetch('ajax/update_cart.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                 body: `id=${encodeURIComponent(productId)}&quantity=${newQty}`
@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const productId = item.dataset.id;
             if (!confirm('Remove this item?')) return;
 
-            fetch('/Gmail Website/ajax/remove_from_cart.php', {
+            fetch('ajax/remove_from_cart.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                 body: `id=${encodeURIComponent(productId)}`

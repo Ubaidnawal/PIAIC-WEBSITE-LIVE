@@ -1,7 +1,9 @@
 <?php
 require_once 'includes/auth.php';
 require_once 'includes/db.php';
+require_once 'includes/permissions.php';
 $page_title = 'Complaint Details';
+require_role(1);
 
 $id = $_GET['id'] ?? 0;
 $stmt = $pdo->prepare("SELECT * FROM complaints WHERE id = ?");
@@ -30,14 +32,15 @@ include 'includes/header.php';
             <div class="col-md-6">
                 <p><strong>Account Type:</strong> <?= htmlspecialchars($c['account_type']) ?></p>
                 <p><strong>Complaint Type:</strong> <?= htmlspecialchars($c['complaint_type']) ?></p>
-                <p><strong>Replacement Required:</strong> <?= $c['replacement_required'] ?></p>
+                <p><strong>Replacement Required:</strong> <?= htmlspecialchars($c['replacement_required']) ?></p>
                 <p><strong>Submitted:</strong> <?= date('F j, Y, g:i a', strtotime($c['created_at'])) ?></p>
             </div>
         </div>
         <p><strong>Description:</strong></p>
         <div class="border rounded p-3 bg-light mb-3" style="white-space: pre-wrap; word-break: break-word;"><?= nl2br(htmlspecialchars($c['description'])) ?></div>
-        <?php if ($c['evidence']): ?>
-            <p><strong>Evidence:</strong> <a href="<?= $c['evidence'] ?>" target="_blank" class="btn btn-sm btn-info"><i class="fas fa-download me-1"></i>Download</a></p>
+        <?php $evidence_url = $c['evidence'] ?? ''; ?>
+        <?php if ($evidence_url !== '' && preg_match('#^https?://#i', $evidence_url)): ?>
+            <p><strong>Evidence:</strong> <a href="<?= htmlspecialchars($evidence_url) ?>" target="_blank" rel="noopener" class="btn btn-sm btn-info"><i class="fas fa-download me-1"></i>Download</a></p>
         <?php endif; ?>
         <div class="mt-3 d-flex flex-wrap gap-2">
             <a href="complaints.php" class="btn btn-secondary"><i class="fas fa-arrow-left me-1"></i>Back</a>

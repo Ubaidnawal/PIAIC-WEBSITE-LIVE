@@ -1,7 +1,9 @@
 <?php
 require_once 'includes/auth.php';
 require_once 'includes/db.php';
+require_once 'includes/permissions.php';
 $page_title = 'Customers';
+require_role(1);
 // Distinct customers from orders
 $stmt = $pdo->query("SELECT DISTINCT email, customer_name, whatsapp, country, city FROM orders ORDER BY created_at DESC");
 $customers = $stmt->fetchAll();

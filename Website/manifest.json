@@ -1,0 +1,17 @@
+{
+  "name": "PVA Fast - Buy PVA Accounts Online",
+  "short_name": "PVA Fast",
+  "description": "Buy verified PVA Social Media Accounts online - Gmail, Facebook, Instagram, TikTok, Outlook, Threads and Twitter PVA accounts with instant delivery.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f2ef",
+  "theme_color": "#023b45",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

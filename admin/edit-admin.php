@@ -30,7 +30,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $confirm_password = $_POST['confirm_password'] ?? '';
 
     // Validate username
-    if (empty($username) || !preg_match('/^[a-zA-Z0-9_]{3,50}$/', $username)) {
+    if (!csrf_verify($_POST['csrf_token'] ?? null)) {
+        $error = 'Invalid security token. Please reload the page and try again.';
+    } elseif (empty($username) || !preg_match('/^[a-zA-Z0-9_]{3,50}$/', $username)) {
         $error = 'Username must be 3-50 characters (letters, numbers, underscores only).';
     } elseif (!in_array($role, get_all_roles())) {
         $error = 'Invalid role selected.';
@@ -38,6 +40,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = 'Invalid status selected.';
     } elseif (!can_assign_role($role)) {
         $error = 'You do not have permission to assign this role.';
+    } elseif ($id !== (int)$_SESSION['admin_id'] && $admin['role'] === 'Super Admin' && is_last_active_super_admin($pdo, $id) && ($role !== 'Super Admin' || $status !== 'Active')) {
+        $error = 'You cannot deactivate or demote the last active Super Admin.';
     } else {
         // Check for duplicate username (excluding current admin)
         $stmt = $pdo->prepare("SELECT COUNT(*) FROM admins WHERE username = ? AND id != ?");
@@ -103,6 +107,7 @@ include 'includes/header.php';
     <div class="card-header"><h4>Edit Admin: <?= htmlspecialchars($admin['username']) ?></h4></div>
     <div class="card-body">
         <form method="POST">
+            <?= csrf_field() ?>
             <div class="mb-3">
                 <label class="form-label">Username</label>
                 <input type="text" name="username" class="form-control" required

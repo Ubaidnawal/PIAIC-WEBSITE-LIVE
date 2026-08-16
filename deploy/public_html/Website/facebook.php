@@ -1,93 +1,62 @@
 <?php
-
 include 'header.php';
 ?>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
    ========================================================= -->
-<section class="gmail-hero-master-nexus section-padding" id="gmailHeroMaster" style="background: #B7A08B; position:relative; overflow:hidden;">
-    <!-- Animated background shapes -->
-    <div style="position:absolute; top:-20%; right:-10%; width:500px; height:500px; background:rgba(2,59,69,0.04); border-radius:50%; pointer-events:none; animation:gmailFloatBlob 8s ease-in-out infinite alternate;"></div>
-    <div style="position:absolute; bottom:-20%; left:-10%; width:400px; height:400px; background:rgba(2,59,69,0.04); border-radius:50%; pointer-events:none; animation:gmailFloatBlob 10s ease-in-out infinite alternate-reverse;"></div>
-    
+<section class="gmail-hero-master-nexus section-padding" id="gmailHeroMaster" style="background: linear-gradient(135deg, #1877F2 0%, #1a6dd4 35%, #0D5FD3 65%, #0a4da8 100%); position:relative; overflow-x: hidden; overflow-y: hidden;">
+    <!-- Animated background shapes - Facebook blue glows -->
+    <div style="position:absolute; top:-20%; right:-10%; width:600px; height:600px; background:radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%); border-radius:50%; pointer-events:none; animation:gmailFloatBlob 8s ease-in-out infinite alternate;"></div>
+    <div style="position:absolute; bottom:-20%; left:-10%; width:450px; height:450px; background:radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%); border-radius:50%; pointer-events:none; animation:gmailFloatBlob 10s ease-in-out infinite alternate-reverse;"></div>
+
     <style>
         @keyframes gmailFloatBlob {
             0% { transform: translate(0, 0) scale(1); }
             100% { transform: translate(50px, 30px) scale(1.1); }
         }
     </style>
-    
+
     <div class="container position-relative" style="z-index:2;">
         <div class="row align-items-center g-5">
             <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
-                <span class="gmail-hero-badge" style="display:inline-flex; align-items:center; gap:8px; background:rgba(2,59,69,0.12); color:#023b45; font-weight:700; font-size:0.75rem; letter-spacing:1.5px; text-transform:uppercase; padding:6px 16px; border-radius:60px; margin-bottom:16px; border:0.5px solid rgba(2,59,69,0.15);">
+                <span class="gmail-hero-badge" style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); color:#ffffff; font-weight:700; font-size:0.75rem; letter-spacing:1.5px; text-transform:uppercase; padding:6px 16px; border-radius:60px; margin-bottom:16px; border:0.5px solid rgba(255,255,255,0.2);">
                     <i class="fab fa-facebook-f me-2"></i> Premium Facebook Solutions
                 </span>
-                <h1 class="gmail-hero-headline" style="font-size:clamp(2.8rem,7vw,4.8rem); font-weight:800; line-height:1.08; color:#023b45; margin-bottom:20px; font-family:'Playfair Display',serif;">
-                    Premium <span style="position:relative; display:inline-block; color:#023b45;">Facebook<span style="position:absolute; bottom:4px; left:0; width:100%; height:8px; background:rgba(2,59,69,0.12); border-radius:4px;"></span></span> Accounts
+                <h1 class="gmail-hero-headline" style="font-size:clamp(2.8rem,7vw,4.8rem); font-weight:800; line-height:1.08; color:#ffffff; margin-bottom:20px; font-family:'Playfair Display',serif;">
+                    Premium <span style="position:relative; display:inline-block; color:#ffffff;">Facebook<span style="position:absolute; bottom:4px; left:0; width:100%; height:8px; background:rgba(255,255,255,0.2); border-radius:4px;"></span></span> Accounts
                 </h1>
-                <p class="gmail-hero-subtitle" style="font-size:1.1rem; color:rgba(2,59,69,0.75); max-width:520px; margin:0 0 28px 0; line-height:1.7;">
+                <p class="gmail-hero-subtitle" style="font-size:1.1rem; color:rgba(255,255,255,0.85); max-width:520px; margin:0 0 28px 0; line-height:1.7;">
                     High-quality Facebook accounts for business, marketing, advertising, and social media growth.
                 </p>
                 <div class="gmail-hero-cta-group d-flex flex-wrap gap-3">
-                    <a href="#gmailProducts" class="gmail-hero-btn-primary" style="background:#023b45; color:white; border:none; padding:14px 36px; border-radius:60px; font-weight:700; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:10px;">
+                    <a href="#gmailProducts" class="gmail-hero-btn-primary" style="background:#ffffff; color:#1877F2; border:none; padding:14px 36px; border-radius:60px; font-weight:700; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:10px; box-shadow:0 8px 24px rgba(0,0,0,0.15);">
                         <i class="fas fa-rocket"></i> Explore Accounts
                     </a>
-                    <a href="#gmailFAQs" class="gmail-hero-btn-secondary" style="background:transparent; color:#023b45; border:2px solid rgba(2,59,69,0.3); padding:12px 32px; border-radius:60px; font-weight:600; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:8px;">
+                    <a href="#gmailFAQs" class="gmail-hero-btn-secondary" style="background:rgba(255,255,255,0.1); color:#ffffff; border:1.5px solid rgba(255,255,255,0.25); padding:12px 32px; border-radius:60px; font-weight:600; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:8px;">
                         <i class="fas fa-circle-question"></i> Learn More
                     </a>
                 </div>
                 <div class="gmail-hero-stats d-flex flex-wrap gap-4 mt-5">
                     <div class="gmail-stat-item" style="text-align:center;">
-                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#023b45; display:block; line-height:1.1;" data-gmail-counter=""></div>
-                        <div style="font-size:0.8rem; color:rgba(2,59,69,0.6);"></div>
+                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#ffffff; display:block; line-height:1.1;" data-gmail-counter=""></div>
+                        <div style="font-size:0.8rem; color:rgba(255,255,255,0.7);"></div>
                     </div>
                     <div class="gmail-stat-item" style="text-align:center;">
-                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#023b45; display:block; line-height:1.1;" data-gmail-counter=""></div>
-                        <div style="font-size:0.8rem; color:rgba(2,59,69,0.6);"></div>
+                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#ffffff; display:block; line-height:1.1;" data-gmail-counter=""></div>
+                        <div style="font-size:0.8rem; color:rgba(255,255,255,0.7);"></div>
                     </div>
                     <div class="gmail-stat-item" style="text-align:center;">
-                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#023b45; display:block; line-height:1.1;" data-gmail-counter=""></div>
-                        <div style="font-size:0.8rem; color:rgba(2,59,69,0.6);"></div>
+                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#ffffff; display:block; line-height:1.1;" data-gmail-counter=""></div>
+                        <div style="font-size:0.8rem; color:rgba(255,255,255,0.7);"></div>
                     </div>
                     <div class="gmail-stat-item" style="text-align:center;">
-                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#023b45; display:block; line-height:1.1;" data-gmail-counter=""></div>
-                        <div style="font-size:0.8rem; color:rgba(2,59,69,0.6);"></div>
+                        <div class="gmail-stat-number" style="font-size:2.2rem; font-weight:800; color:#ffffff; display:block; line-height:1.1;" data-gmail-counter=""></div>
+                        <div style="font-size:0.8rem; color:rgba(255,255,255,0.7);"></div>
                     </div>
                 </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800">
-                <div class="gmail-hero-image-wrapper" style="background:white; border-radius:24px; padding:1.5rem; box-shadow:0 20px 50px rgba(0,0,0,0.08);">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='100' font-family='Inter' font-size='32' fill='%23023b45' font-weight='800'%3E%F0%9F%93%98%20Facebook%20Premium%3C/text%3E%3Ctext x='60' y='150' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EVerified%20%26%20Aged%20Facebook%20Accounts%3C/text%3E%3Ctext x='60' y='190' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Profile%20Ready%20%7C%20Secure%20Login%3C/text%3E%3Ctext x='60' y='225' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Business%20Ready%20%7C%20Bulk%20Available%3C/text%3E%3Ccircle cx='400' cy='110' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='385' y='122' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%98%3C/text%3E%3C/svg%3E" alt="Premium Facebook Accounts" style="width:100%; height:auto; display:block; border-radius:12px;">
-                </div>
+          
             </div>
         </div>
     </div>
@@ -817,6 +786,69 @@ include 'header.php';
             }
         }
 
+        /* ============================================
+           RESPONSIVE: DIRECT FIXES FOR OVERFLOW ISSUES
+        ============================================ */
+        @media (max-width: 768px) {
+            .gmail-hero-master-nexus > div[style*="position:absolute"] { display: none !important; }
+        }
+        @media (max-width: 576px) {
+            .gmail-hero-subtitle { max-width: 100% !important; }
+        }
+        @media (max-width: 576px) {
+            .card-top-image { height: 110px !important; }
+            .attract-card { margin-bottom: 0 !important; }
+            .card-content { padding: 0.8rem !important; }
+            .card-title { font-size: 1.1rem !important; }
+            .current-price { font-size: 1.3rem !important; }
+            .old-price { font-size: 0.85rem !important; }
+            .qty-badge { font-size: 0.6rem !important; padding: 0.15rem 0.5rem !important; }
+            .features-mega { padding: 0.4rem !important; gap: 0.15rem 0.3rem !important; }
+            .feat { font-size: 0.55rem !important; gap: 3px !important; }
+            .btn-gradient-cart, .btn-outline-details { font-size: 0.72rem !important; padding: 0.5rem 0.6rem !important; }
+        }
+        @media (max-width: 576px) {
+            .detail-image-wrap { height: 140px !important; }
+            .detail-modal .modal-body { padding: 12px !important; }
+            .detail-modal .modal-footer { padding: 12px !important; }
+            .modal-dialog { margin: 8px !important; }
+            #detailProductPrice { font-size: 1.5rem !important; }
+            .detail-feature-item { font-size: 0.8rem !important; }
+        }
+        @media (max-width: 576px) {
+            .review-card-item { padding: 0.8rem !important; }
+            .rating-distribution { padding: 1rem !important; }
+        }
+        @media (max-width: 576px) {
+            .faq-accordion-final .accordion-button { font-size: 0.85rem !important; padding: 12px 14px !important; }
+            .faq-accordion-final .accordion-body { font-size: 0.8rem !important; padding: 0 14px 14px !important; }
+        }
+        @media (max-width: 576px) {
+            .feature-row-alt { padding: 0.6rem 0.8rem !important; }
+            .feature-row-alt span { font-size: 0.8rem !important; }
+        }
+        @media (max-width: 576px) {
+            .stat-number-alt { font-size: 1.8rem !important; }
+            .stat-label-alt { font-size: 0.75rem !important; }
+        }
+        @media (max-width: 576px) {
+            .table img[width="50"] { width: 28px !important; height: 28px !important; }
+        }
+        @media (max-width: 991px) {
+            .section-title-head { font-size: 2rem !important; }
+            .section-head { margin-bottom: 2rem !important; }
+            .cards-premium-container { padding: 0 10px; }
+        }
+        @media (min-width: 992px) and (max-width: 1199.98px) {
+            .cards-premium-container { max-width: 960px; }
+            .card-title { font-size: 1.3rem; }
+            .current-price { font-size: 1.6rem; }
+            .card-content { padding: 1.2rem 1rem; }
+            .features-mega { gap: 0.2rem 0.4rem; padding: 0.5rem; }
+            .feat { font-size: 0.6rem; }
+            .btn-gradient-cart, .btn-outline-details { font-size: 0.78rem; padding: 0.6rem 0.8rem; }
+        }
+
         /* AOS override */
         [data-aos] {
             pointer-events: none;
@@ -842,27 +874,26 @@ include 'header.php';
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: FRESH FACEBOOK
-            ========================================= -->
+            <!-- CARD 1: FRESH FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> Fresh</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Fresh Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Fresh Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Fresh Facebook Accounts</em></h3>
                         <p class="short-desc"><em>Brand new Facebook accounts, ready for immediate use</em></p>
+                        <h5><em>Fresh Account</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(95 reviews)</span>
                         </div>
                         <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>30</span>
-                            <span class="old-price">$40</span>
-                            <span class="discount-badge">-25%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
+                            <span class="current-price"><span class="price-unit">$</span>90</span>
+                            <span class="old-price">$150</span>
+                            <span class="discount-badge">-21%</span>
+                            <span class="qty-badge"><i class="fas fa-database"></i> 500 Accounts</span>
                         </div>
                         <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>320</strong> available</div>
                         <div class="features-mega">
@@ -881,27 +912,26 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 2: PVA FACEBOOK
-            ========================================= -->
+            <!-- CARD 2: PVA FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-hot"><i class="fas fa-fire"></i> PVA</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="PVA Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="PVA Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>PVA Facebook Accounts</em></h3>
                         <p class="short-desc"><em>Phone verified Facebook accounts with high trust score</em></p>
+                        <h5><em>2012 - 2020 year</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(215 reviews)</span>
                         </div>
                         <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>55</span>
-                            <span class="old-price">$70</span>
-                            <span class="discount-badge">-29%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 100 Accounts</span>
+                            <span class="current-price"><span class="price-unit">$</span>32</span>
+                            <span class="old-price">$42</span>
+                            <span class="discount-badge">-10%</span>
+                            <span class="qty-badge"><i class="fas fa-database"></i> 10 Accounts</span>
                         </div>
                         <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>180</strong> available</div>
                         <div class="features-mega">
@@ -920,27 +950,26 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 3: AGED FACEBOOK
-            ========================================= -->
+            <!-- CARD 3: AGED FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-crown"></i> Aged</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Aged Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Aged Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Aged Facebook Accounts</em></h3>
-                        <p class="short-desc"><em>2+ year old Facebook profiles with established history</em></p>
+                        <p class="short-desc"><em>10+ year old Facebook profiles with established history</em></p>
+                        <h5><em>2012 - 2020 year</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(178 reviews)</span>
                         </div>
                         <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>150</span>
+                            <span class="current-price"><span class="price-unit">$</span>160</span>
                             <span class="old-price">$180</span>
-                            <span class="discount-badge">-25%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 300 Accounts</span>
+                            <span class="discount-badge">-10%</span>
+                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
                         </div>
                         <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>95</strong> available</div>
                         <div class="features-mega">
@@ -959,27 +988,26 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 4: BUSINESS FACEBOOK
-            ========================================= -->
+            <!-- CARD 4: BUSINESS FACEBOOK -->
             <div class="col" data-product-id="facebook">
                 <div class="attract-card">
                     <div class="badge-extra badge-prem"><i class="fas fa-briefcase"></i> Business</div>
                     <div class="card-top-image">
-                        <img src="../Image/facebook.jpg" alt="Business Facebook Accounts">
+                        <img src="../Image/facebook.jpg" alt="Business Facebook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Business Facebook Accounts</em></h3>
                         <p class="short-desc"><em>Premium business-ready Facebook profiles for marketing</em></p>
+                        <h5><em>Fresh Account</em></h5>
                         <div class="product-rating">
                             <div class="star-rating" data-product="facebook"></div>
                             <span class="rating-count" data-product="facebook">(142 reviews)</span>
                         </div>
                         <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>250</span>
-                            <span class="old-price">$280</span>
-                            <span class="discount-badge">-45%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 500 Accounts</span>
+                            <span class="current-price"><span class="price-unit">$</span>180</span>
+                            <span class="old-price">$240</span>
+                            <span class="discount-badge">-40%</span>
+                            <span class="qty-badge"><i class="fas fa-database"></i> 1000 Accounts</span>
                         </div>
                         <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>55</strong> available</div>
                         <div class="features-mega">
@@ -1051,7 +1079,7 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/instagram.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/facebook.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -1426,18 +1454,41 @@ include 'header.php';
 
                     var detailImage = document.getElementById('detailProductImage');
                     if (detailImage) {
-                        detailImage.src = '../Image/instagram.jpg';
+                        detailImage.src = '../Image/facebook.jpg';
                     }
 
                     detailModal.show();
                 });
             });
 
-            // Modal Add to Cart
+            // Modal Add to Cart — calls server, updates counter
             document.getElementById('modalAddToCartBtn').addEventListener('click', function() {
-                const name = modalProductName.textContent;
-                showToast('🛒 ' + name + ' added to cart from details!');
-                detailModal.hide();
+                const name = document.getElementById('detailProductName')?.textContent || '';
+                const priceText = document.getElementById('detailProductPrice')?.textContent || '0';
+                const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
+                if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
+                const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
+                fetch('ajax/add_to_cart.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)
+                })
+                .then(function(r) { return r.json(); })
+                .then(function(data) {
+                    if (data.success) {
+                        showToast(data.message);
+                        if (data.cart_count !== undefined) {
+                            document.querySelectorAll('.cart-counter').forEach(function(c) {
+                                c.textContent = data.cart_count;
+                                if (data.cart_count > 0) c.classList.add('visible');
+                                else c.classList.remove('visible');
+                            });
+                        }
+                        var modal = bootstrap.Modal.getInstance(document.getElementById('productDetailModal'));
+                        if (modal) modal.hide();
+                    } else { showToast(data.message || 'Error adding product.', 'error'); }
+                })
+                .catch(function() { showToast('Network error. Please try again.', 'error'); });
             });
 
             // ============================
@@ -1537,9 +1588,9 @@ include 'header.php';
                 <i class="fas fa-heart me-2"></i> Why Choose Us
             </span>
             <h2 class="gmail-why-title" style="font-size:clamp(2rem,4vw,2.8rem); font-weight:800; line-height:1.15; color:#023b45; font-family:'Playfair Display',serif;">
-                Why Our <span style="position:relative; display:inline-block; color:#023b45;">Gmail<span style="position:absolute; bottom:2px; left:0; width:100%; height:4px; background:rgba(2,59,69,0.2); border-radius:4px;"></span></span> Accounts?
+                Why Our <span style="position:relative; display:inline-block; color:#023b45;">Facebook<span style="position:absolute; bottom:2px; left:0; width:100%; height:4px; background:rgba(2,59,69,0.2); border-radius:4px;"></span></span> Accounts?
             </h2>
-            <p style="color:rgba(2,59,69,0.7); max-width:550px; margin:0 auto;">The advantages of choosing our premium Gmail services</p>
+            <p style="color:rgba(2,59,69,0.7); max-width:550px; margin:0 auto;">The advantages of choosing our premium Facebook services</p>
         </div>
         <div class="gmail-why-grid row g-4" data-aos="fade-up" data-aos-delay="100">
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
@@ -1605,7 +1656,7 @@ include 'header.php';
                 <i class="fas fa-list-check me-2"></i> Account Features
             </span>
             <h2 class="gmail-features-title" style="font-size:clamp(2rem,4vw,2.8rem); font-weight:800; line-height:1.15; color:#023b45; font-family:'Playfair Display',serif;">
-                Premium <span style="position:relative; display:inline-block; color:#023b45;">Gmail<span style="position:absolute; bottom:2px; left:0; width:100%; height:4px; background:rgba(2,59,69,0.2); border-radius:4px;"></span></span> Features
+                Premium <span style="position:relative; display:inline-block; color:#023b45;">Facebook<span style="position:absolute; bottom:2px; left:0; width:100%; height:4px; background:rgba(2,59,69,0.2); border-radius:4px;"></span></span> Features
             </h2>
             <p style="color:rgba(2,59,69,0.7); max-width:550px; margin:0 auto;">What makes our Gmail accounts exceptional</p>
         </div>
@@ -1994,16 +2045,16 @@ include 'header.php';
         <div class="gmail-cta-wrapper text-center" data-aos="zoom-in" data-aos-duration="800">
             <div style="max-width:700px; margin:0 auto;">
                 <h2 style="font-size:clamp(2.2rem,4.5vw,3.2rem); font-weight:800; color:#FEFAF7; font-family:'Playfair Display',serif; line-height:1.1; margin-bottom:16px;">
-                    Ready To Order <span style="color:#B7A08B;">Premium Gmail Accounts</span>?
+                    Ready To Order <span style="color:#B7A08B;">Premium Facebook Accounts</span>?
                 </h2>
                 <p style="font-size:1.1rem; color:rgba(254,250,247,0.8); margin:0 auto 30px;">
-                    Get high-quality Gmail accounts with fast delivery and professional support.
+                    Get high-quality facebook accounts with fast delivery and professional support.
                 </p>
                 <div class="gmail-cta-btn-group d-flex flex-wrap justify-content-center gap-3">
                     <a href="#gmailProducts" class="gmail-cta-primary" style="background:#B7A08B; color:#023b45; border:none; padding:14px 38px; border-radius:60px; font-weight:700; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:10px;">
                         <i class="fas fa-shopping-cart"></i> Order Now
                     </a>
-                    <a href="#" class="gmail-cta-secondary" style="background:transparent; color:#FEFAF7; border:2px solid rgba(254,250,247,0.3); padding:12px 34px; border-radius:60px; font-weight:600; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:8px;">
+                    <a href="contact.php" class="gmail-cta-secondary" style="background:transparent; color:#FEFAF7; border:2px solid rgba(254,250,247,0.3); padding:12px 34px; border-radius:60px; font-weight:600; font-size:0.95rem; transition:all 0.3s; text-decoration:none; display:inline-flex; align-items:center; gap:8px;">
                         <i class="fas fa-headset"></i> Contact Support
                     </a>
                 </div>
@@ -2023,13 +2074,13 @@ include 'header.php';
     
     /* Hero hover effects */
     .gmail-hero-btn-primary:hover {
-        background: #012b34 !important;
+        background: #f0f0f0 !important;
         transform: translateY(-3px);
-        box-shadow: 0 10px 30px rgba(2,59,69,0.3);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
     }
     .gmail-hero-btn-secondary:hover {
-        border-color: #023b45 !important;
-        background: rgba(2,59,69,0.06);
+        border-color: rgba(255,255,255,0.5) !important;
+        background: rgba(255,255,255,0.15);
         transform: translateY(-3px);
     }
     
@@ -2253,6 +2304,13 @@ include 'header.php';
         .gmail-trust-card div:last-child {
             font-size: 0.7rem !important;
         }
+    }
+
+    /* ── Scrollbar fix ── */
+    .gmail-hero-master-nexus,
+    .gmail-hero-master-nexus * {
+        overflow-x: hidden !important;
+        overflow-y: hidden !important;
     }
 </style>
 

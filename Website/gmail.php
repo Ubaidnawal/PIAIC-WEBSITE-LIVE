@@ -1,35 +1,7 @@
 <?php
-
 include 'header.php';
 ?>
 <style>html, body { max-width: 100vw; overflow-x: hidden; }</style>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>NOVA | Holographic Quantum Slider</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
@@ -946,21 +918,17 @@ include 'header.php';
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: GMAIL
-            ========================================= -->
             <div class="col" data-product-id="gmail">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -35%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts">
+                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Gmail Accounts</em></h3>
                         <p class="short-desc"><em>Premium GSuite ready, aged profiles, instant access</em></p>
                         <h5><em>Fresh Account</em></h5>
                         <div class="product-rating">
-                           
                             <div class="star-rating" data-product="gmail"></div>
                             <br>
                             <span class="rating-count" data-product="gmail">(128 reviews)</span>
@@ -988,15 +956,11 @@ include 'header.php';
                 </div>
             </div>
 
-            <!-- =========================================
-            CARD 2: FACEBOOK
-            ========================================= -->
-
-  <div class="col" data-product-id="gmail">
+            <div class="col" data-product-id="gmail">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -25%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts">
+                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Gmail Accounts</em></h3>
@@ -1029,16 +993,11 @@ include 'header.php';
                 </div>
             </div>
 
-
-
-            <!-- =========================================
-            CARD 3: INSTAGRAM
-            ========================================= -->
-  <div class="col" data-product-id="gmail">
+            <div class="col" data-product-id="gmail">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -40%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts">
+                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Gmail Accounts</em></h3>
@@ -1071,16 +1030,11 @@ include 'header.php';
                 </div>
             </div>
 
-  
-            <!-- =========================================
-            CARD 4: TWITTER X
-            ========================================= -->
-
-  <div class="col" data-product-id="gmail">
+            <div class="col" data-product-id="gmail">
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -50%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts">
+                        <img src=" ../Image/gmail.jpg" alt="Gmail Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Gmail Accounts</em></h3>
@@ -1112,8 +1066,6 @@ include 'header.php';
                     </div>
                 </div>
             </div>
-
-        
 
         </div>
     </div>
@@ -1168,7 +1120,7 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/gmail.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/gmail.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -1443,7 +1395,7 @@ include 'header.php';
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)

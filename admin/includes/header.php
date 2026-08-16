@@ -80,7 +80,7 @@
                 <div class="topbar-user">
                     <i class="fas fa-user-circle me-1"></i>
                     <span>Welcome, <?= htmlspecialchars($_SESSION['admin_username'] ?? 'Admin') ?></span>
-                    <span class="badge bg-<?= $_SESSION['admin_role'] === 'Super Admin' ? 'danger' : ($_SESSION['admin_role'] === 'Admin' ? 'primary' : ($_SESSION['admin_role'] === 'Manager' ? 'warning' : 'secondary')) ?> ms-2"><?= htmlspecialchars($_SESSION['admin_role'] ?? 'Staff') ?></span>
+                    <span class="badge bg-<?= role_badge_class($_SESSION['admin_role'] ?? 'Staff') ?> ms-2"><?= htmlspecialchars($_SESSION['admin_role'] ?? 'Staff') ?></span>
                 </div>
             </div>
             <!-- Mobile page title -->

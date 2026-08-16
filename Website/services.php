@@ -1,23 +1,4 @@
-<?php session_start(); ?><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Premium PVA accounts marketplace with unique modern design." />
-    <title>Alt • Premium Accounts Marketplace</title>
-
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-    <!-- AOS Scroll Animations -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-
+<?php include 'header.php'; ?>
     <style>
         /* ============================================
            RESET & VARIABLES
@@ -1008,9 +989,6 @@
             overflow: hidden !important;
         }
     </style>
-</head>
-<body>
-<?php include 'header.php'; ?>
 
     <!-- =========================================
     HERO
@@ -1054,7 +1032,7 @@
                 <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
                     <div class="hero-image-alt">
                         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='110' font-family='Inter' font-size='30' fill='%23023b45' font-weight='800'%3E%F0%9F%94%92%20Premium%20Accounts%3C/text%3E%3Ctext x='60' y='160' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EGmail%20%7C%20Facebook%20%7C%20Instagram%20%7C%20Twitter%3C/text%3E%3Ctext x='60' y='200' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Verified%20%7C%20Aged%20%7C%20Instant%20Delivery%3C/text%3E%3Ctext x='60' y='240' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%F0%9F%92%B0%20Secure%20Purchase%20%7C%20%F0%9F%9B%A1%EF%B8%8F%2024%2F7%20Support%3C/text%3E%3Ccircle cx='460' cy='90' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ccircle cx='460' cy='90' r='30' fill='%23023b45' opacity='0.12'/%3E%3Ctext x='442' y='102' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%A6%3C/text%3E%3C/svg%3E"
-                             alt="Premium Accounts" class="img-fluid">
+                             alt="Premium Accounts" class="img-fluid" loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>
@@ -1187,7 +1165,7 @@
                 <div class="col-lg-6" data-aos="fade-left">
                     <div class="p-4 bg-white rounded-4 shadow-sm">
                         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='20'/%3E%3Crect x='40' y='40' width='420' height='270' rx='16' fill='white' stroke='%23023b45' stroke-width='2'/%3E%3Ctext x='70' y='100' font-family='Inter' font-size='24' fill='%23023b45' font-weight='800'%3E%F0%9F%94%90%20Premium%20Features%3C/text%3E%3Ctext x='70' y='145' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.85'%3E%E2%80%A2%20Phone%20Verified%20%28PVA%29%3C/text%3E%3Ctext x='70' y='180' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.85'%3E%E2%80%A2%20Aged%20%26%20Fresh%20Options%3C/text%3E%3Ctext x='70' y='215' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.85'%3E%E2%80%A2%20High%20Trust%20Score%3C/text%3E%3Ctext x='70' y='250' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.85'%3E%E2%80%A2%20Recovery%20Access%3C/text%3E%3Ctext x='70' y='285' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.85'%3E%E2%80%A2%20Instant%20Delivery%3C/text%3E%3Ccircle cx='380' cy='160' r='55' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='364' y='172' font-family='Inter' font-size='44' fill='%23023b45'%3E%F0%9F%94%92%3C/text%3E%3C/svg%3E"
-                             alt="Features" class="img-fluid">
+                             alt="Features" class="img-fluid" loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>

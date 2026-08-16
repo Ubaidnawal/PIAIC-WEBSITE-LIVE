@@ -1,29 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Premium Footer | Gmail Services</title>
-
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts: Modern Typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- AOS Scroll Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-    <!-- Responsive CSS -->
-    <link rel="stylesheet" href="../assets/css/responsive.css?v=1.0">
-    
-    <style>
+<style>
+    /* ========== ULTRA MODERN PREMIUM FOOTER ========== */
         * {
             margin: 0;
             padding: 0;
@@ -422,7 +398,7 @@
                         <div class="footer-logo">
                             <i class="fas fa-envelope-open-text"></i> Gmail<span style="color: #B7A08B;">Hub</span>
                         </div>
-                        <p class="footer-desc">
+                        <p class="footer-desc" data-i18n="footer.description">
                             Premium Gmail account provider trusted by 5000+ businesses worldwide. 
                             Secure, verified, and instantly delivered accounts with lifetime support.
                         </p>
@@ -446,13 +422,13 @@
                 <!-- Quick Links -->
                 <div class="col-lg-2 col-md-6">
                     <div class="glass-footer-card">
-                        <h3 class="footer-heading">Quick Links</h3>
+                        <h3 class="footer-heading" data-i18n="footer.quick_links">Quick Links</h3>
                         <ul class="footer-links">
-                            <li><a href="index.php"><i class="fas fa-chevron-right"></i> Home</a></li>
-                            <li><a href="about.php"><i class="fas fa-chevron-right"></i> About Us</a></li>
-                            <li><a href="services.php"><i class="fas fa-chevron-right"></i> Services</a></li>
-                            <li><a href="complain.php"><i class="fas fa-chevron-right"></i> Complain</a></li>
-                            <li><a href="contact.php"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                            <li><a href="index.php"><i class="fas fa-chevron-right"></i> <span data-i18n="nav.home">Home</span></a></li>
+                            <li><a href="about.php"><i class="fas fa-chevron-right"></i> <span data-i18n="footer.about_us">About Us</span></a></li>
+                            <li><a href="services.php"><i class="fas fa-chevron-right"></i> <span data-i18n="nav.services">Services</span></a></li>
+                            <li><a href="complain.php"><i class="fas fa-chevron-right"></i> <span data-i18n="nav.complain">Complain</span></a></li>
+                            <li><a href="contact.php"><i class="fas fa-chevron-right"></i> <span data-i18n="nav.contact">Contact</span></a></li>
                         </ul>
                     </div>
                 </div>
@@ -460,14 +436,14 @@
                 <!-- Services Links -->
                 <div class="col-lg-3 col-md-6">
                     <div class="glass-footer-card">
-                        <h3 class="footer-heading">Our Services</h3>
+                        <h3 class="footer-heading" data-i18n="footer.our_services">Our Services</h3>
                         <ul class="footer-links">
-                            <li><a href="#"><i class="fas fa-check-circle"></i> Verified Gmail Accounts</a></li>
-                            <li><a href="#"><i class="fas fa-calendar-alt"></i> Aged Gmail Accounts</a></li>
-                            <li><a href="#"><i class="fas fa-layer-group"></i> Bulk Gmail Accounts</a></li>
-                            <li><a href="#"><i class="fas fa-shield-alt"></i> Secure Accounts</a></li>
-                            <li><a href="#"><i class="fas fa-bolt"></i> Instant Delivery</a></li>
-                            <li><a href="#"><i class="fas fa-headset"></i> 24/7 Support</a></li>
+                            <li><a href="#"><i class="fas fa-check-circle"></i> <span data-i18n="footer.service_verified">Verified Gmail Accounts</span></a></li>
+                            <li><a href="#"><i class="fas fa-calendar-alt"></i> <span data-i18n="footer.service_aged">Aged Gmail Accounts</span></a></li>
+                            <li><a href="#"><i class="fas fa-layer-group"></i> <span data-i18n="footer.service_bulk">Bulk Gmail Accounts</span></a></li>
+                            <li><a href="#"><i class="fas fa-shield-alt"></i> <span data-i18n="footer.service_secure">Secure Accounts</span></a></li>
+                            <li><a href="#"><i class="fas fa-bolt"></i> <span data-i18n="footer.service_instant">Instant Delivery</span></a></li>
+                            <li><a href="#"><i class="fas fa-headset"></i> <span data-i18n="footer.service_support">24/7 Support</span></a></li>
                         </ul>
                     </div>
                 </div>
@@ -475,12 +451,12 @@
                 <!-- Contact & Newsletter -->
  <div class="col-lg-3 col-md-6">
     <div class="glass-footer-card">
-        <h3 class="footer-heading">Get In Touch</h3>
+        <h3 class="footer-heading" data-i18n="footer.get_in_touch">Get In Touch</h3>
 
         <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-envelope"></i></div>
             <div class="contact-text">
-                <strong>Email Us</strong>
+                <strong data-i18n="footer.email_us">Email Us</strong>
                 <span>
                     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pvafast947@gmail.com" class="text-white nexum" target="_blank">
                         pvafast947@gmail.com
@@ -516,8 +492,8 @@
         <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-clock"></i></div>
             <div class="contact-text">
-                <strong>Support Timing</strong>
-                <span>24/7 Live Support</span>
+                <strong data-i18n="footer.support_timing">Support Timing</strong>
+                <span data-i18n="footer.support_24_7">24/7 Live Support</span>
             </div>
         </div>
     </div>
@@ -563,15 +539,15 @@
                     <div class="glass-footer-card" style="padding: 1.5rem;">
                         <div class="row align-items-center g-3">
                             <div class="col-md-6">
-                                <h3 class="footer-heading" style="margin-bottom: 0;">Subscribe to Newsletter</h3>
-                                <p class="text-sm text-[#FEFAF7] opacity-60 mb-0 mt-1">Get latest updates & exclusive offers</p>
+                                <h3 class="footer-heading" style="margin-bottom: 0;" data-i18n="footer.newsletter_title">Subscribe to Newsletter</h3>
+                                <p class="text-sm text-[#FEFAF7] opacity-60 mb-0 mt-1" data-i18n="footer.newsletter_subtitle">Get latest updates & exclusive offers</p>
                             </div>
                             <div class="col-md-6">
                                 <div class="newsletter-group">
-                                    <input type="email" class="newsletter-input" placeholder="Enter your email address" id="newsletterEmail">
+                                    <input type="email" class="newsletter-input" data-i18n-placeholder="footer.newsletter_placeholder" placeholder="Enter your email address" id="newsletterEmail">
                                 </div>
                                 <button class="btn-subscribe" id="subscribeBtn">
-                                    Subscribe Now <i class="fas fa-paper-plane ms-2"></i>
+                                    <span data-i18n="footer.subscribe_btn">Subscribe Now</span> <i class="fas fa-paper-plane ms-2"></i>
                                 </button>
                             </div>
                         </div>
@@ -584,15 +560,15 @@
 
             <!-- Bottom Bar -->
             <div class="bottom-bar">
-                <div class="copyright">
+                <div class="copyright" data-i18n="footer.copyright">
                     © 2024 GmailHub | Premium Gmail Accounts. All rights reserved.
                 </div>
                 <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms & Conditions</a>
-                    <a href="#">Cookie Policy</a>
+                    <a href="#" data-i18n="footer.privacy_policy">Privacy Policy</a>
+                    <a href="#" data-i18n="footer.terms_conditions">Terms & Conditions</a>
+                    <a href="#" data-i18n="footer.cookie_policy">Cookie Policy</a>
                 </div>
-                <div class="designer-text">
+                <div class="designer-text" data-i18n="footer.designed_by">
                     <i class="fas fa-code"></i> Designed with premium experience
                 </div>
             </div>
@@ -600,7 +576,7 @@
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
+
     <script>
         // ==============================================
         // ULTRA MODERN PREMIUM FOOTER - JAVASCRIPT
@@ -819,21 +795,10 @@
             }, { threshold: 0.1 });
             
             footerElements.forEach(el => {
-                el.style.opacity = '0';
-                el.style.transform = 'translateY(20px)';
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
                 el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-                scrollObserver.observe(el);
             });
-            
-            // Force reveal after small delay
-            setTimeout(() => {
-                footerElements.forEach(el => {
-                    if(el.style.opacity === '0') {
-                        el.style.opacity = '1';
-                        el.style.transform = 'translateY(0)';
-                    }
-                });
-            }, 300);
         })();
     </script>
 

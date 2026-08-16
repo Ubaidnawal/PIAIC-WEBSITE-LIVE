@@ -1,22 +1,6 @@
 <?php include 'header.php'; ?>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>About Us | PVA Website â€“ Premium Phone Verified Accounts</title>
-    
-    <!-- Bootstrap 5 + Icons + Fonts -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- AOS & Swiper -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    
-    <style>
+<style>
         * {
             margin: 0;
             padding: 0;
@@ -629,7 +613,7 @@
 <br>
 <!-- Contact Information Cards (FIXED: removed ms-5 margin to kill horizontal scroll) -->
 <div class='text-center'>
-    <h1><b><em>Contact US</em> </b></h1>
+    <h2 class="seo-h1"><b><em>Contact US</em> </b></h2>
 </div>
 <br>
 <div style='background: #023b45;' class="container py-2 rounded-5">

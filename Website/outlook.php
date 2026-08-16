@@ -80,7 +80,7 @@ include 'header.php';
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800">
                 <!-- <div class="outlook-hero-image-wrapper" style="background:white; border-radius:24px; padding:1.5rem; box-shadow:0 20px 50px rgba(0,0,0,0.08);">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='100' font-family='Inter' font-size='32' fill='%23023b45' font-weight='800'%3E%F0%9F%93%A7%20Outlook%20Premium%3C/text%3E%3Ctext x='60' y='150' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EVerified%20%26%20Aged%20Outlook%20Accounts%3C/text%3E%3Ctext x='60' y='190' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Phone%20Verified%20%7C%20Secure%20Login%3C/text%3E%3Ctext x='60' y='225' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Recovery%20Access%20%7C%20Bulk%20Available%3C/text%3E%3Ccircle cx='400' cy='110' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='385' y='122' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%A7%3C/text%3E%3C/svg%3E" alt="Premium Outlook Accounts" style="width:100%; height:auto; display:block; border-radius:12px;">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='100' font-family='Inter' font-size='32' fill='%23023b45' font-weight='800'%3E%F0%9F%93%A7%20Outlook%20Premium%3C/text%3E%3Ctext x='60' y='150' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EVerified%20%26%20Aged%20Outlook%20Accounts%3C/text%3E%3Ctext x='60' y='190' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Phone%20Verified%20%7C%20Secure%20Login%3C/text%3E%3Ctext x='60' y='225' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Recovery%20Access%20%7C%20Bulk%20Available%3C/text%3E%3Ccircle cx='400' cy='110' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='385' y='122' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%A7%3C/text%3E%3C/svg%3E" alt="Premium Outlook Accounts" style="width:100%; height:auto; display:block; border-radius:12px;" loading="lazy" decoding="async">
                 </div>
             </div> -->
         </div>
@@ -105,7 +105,7 @@ include 'header.php';
             <!-- Type 1: Fresh Outlook -->
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
                 <div class="outlook-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">ðŸ†•</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-envelope"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Fresh Outlook Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Brand new accounts, ready for immediate use</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -121,7 +121,7 @@ include 'header.php';
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="150">
                 <div class="outlook-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:2px solid #023b45; position:relative;">
                     <div style="position:absolute; top:-10px; right:20px; background:#023b45; color:white; font-size:0.6rem; font-weight:700; padding:3px 12px; border-radius:20px; text-transform:uppercase;">Popular</div>
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">ðŸ“ž</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-phone-alt"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">PVA Outlook Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Phone Verified Accounts with maximum security</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -130,13 +130,13 @@ include 'header.php';
                         <li style="padding:4px 0; display:flex; align-items:center; gap:8px; font-size:0.85rem; color:rgba(2,59,69,0.8);"><i class="fas fa-check-circle" style="color:#023b45;"></i> Recovery access</li>
                     </ul>
                     <!-- <div style="font-size:1.6rem; font-weight:800; color:#023b45; margin:8px 0;">$4.99</div> -->
-                    <!-- <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now â†’</a> -->
+                    <!-- <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now →</a> -->
                 </div>
             </div>
             <!-- Type 3: Aged Outlook -->
             <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
                 <div class="outlook-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">ðŸ“œ</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;"><i class="fas fa-calendar-alt"></i></div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Aged Outlook Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">2+ year old accounts with established history</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -145,13 +145,13 @@ include 'header.php';
                         <li style="padding:4px 0; display:flex; align-items:center; gap:8px; font-size:0.85rem; color:rgba(2,59,69,0.8);"><i class="fas fa-check-circle" style="color:#023b45;"></i> Activity history</li>
                     </ul>
                     <!-- <div style="font-size:1.6rem; font-weight:800; color:#023b45; margin:8px 0;">$7.99</div>
-                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now â†’</a> -->
+                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now →</a> -->
                 </div>
             </div>
             <!-- Type 4: Business Outlook -->
             <!-- <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="250"> -->
                 <!-- <div class="outlook-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">ðŸ’¼</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">💼</div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Business Outlook Accounts</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Premium accounts optimized for business use</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -160,13 +160,13 @@ include 'header.php';
                         <li style="padding:4px 0; display:flex; align-items:center; gap:8px; font-size:0.85rem; color:rgba(2,59,69,0.8);"><i class="fas fa-check-circle" style="color:#023b45;"></i> Bulk discounts</li>
                     </ul> -->
                     <!-- <div style="font-size:1.6rem; font-weight:800; color:#023b45; margin:8px 0;">$9.99</div>
-                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now â†’</a> -->
+                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Order Now →</a> -->
                 <!-- </div>
             </div> -->
             <!-- Type 5: Bulk Outlook -->
             <!-- <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="300"> -->
                 <!-- <div class="outlook-type-card" style="background:white; border-radius:24px; padding:2rem 1.5rem; box-shadow:0 8px 25px rgba(0,0,0,0.05); transition:all 0.4s; height:100%; border:1px solid rgba(2,59,69,0.04);">
-                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">ðŸ“¦</div>
+                    <div style="font-size:2.8rem; color:#023b45; margin-bottom:12px;">📦</div>
                     <h3 style="color:#023b45; font-weight:800; font-size:1.4rem; margin-bottom:4px;">Bulk Outlook Packages</h3>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem; margin-bottom:12px;">Large quantity accounts with special pricing</p>
                     <ul style="list-style:none; padding:0; margin:0 0 16px 0;">
@@ -175,7 +175,7 @@ include 'header.php';
                         <li style="padding:4px 0; display:flex; align-items:center; gap:8px; font-size:0.85rem; color:rgba(2,59,69,0.8);"><i class="fas fa-check-circle" style="color:#023b45;"></i> Fast delivery</li>
                     </ul>
                     <div style="font-size:1.6rem; font-weight:800; color:#023b45; margin:8px 0;">Contact</div>
-                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Inquire Now â†’</a>
+                    <a href="#outlookProducts" class="outlook-type-btn" style="background:#023b45; color:white; border:none; padding:8px 24px; border-radius:60px; font-weight:700; font-size:0.8rem; text-decoration:none; display:inline-block; transition:all 0.3s;">Inquire Now →</a>
                 </div>
             </div>
         </div>
@@ -851,17 +851,17 @@ include 'header.php';
         /* ============================================
            RESPONSIVE: DIRECT FIXES FOR OVERFLOW ISSUES
         ============================================ */
-        /* â”€â”€ Hero blob backgrounds: too big on mobile â†’ hide â”€â”€ */
+        /* ── Hero blob backgrounds: too big on mobile → hide ── */
         @media (max-width: 768px) {
             .outlook-hero-master-nexus > div[style*="position:absolute"] {
                 display: none !important;
             }
         }
-        /* â”€â”€ Hero subtitle: fixed max-width overflows on small screens â”€â”€ */
+        /* ── Hero subtitle: fixed max-width overflows on small screens ── */
         @media (max-width: 576px) {
             .outlook-hero-subtitle { max-width: 100% !important; }
         }
-        /* â”€â”€ Card images: fixed height needs to scale â”€â”€ */
+        /* ── Card images: fixed height needs to scale ── */
         @media (max-width: 576px) {
             .card-top-image { height: 110px !important; }
             .attract-card { margin-bottom: 0 !important; }
@@ -874,7 +874,7 @@ include 'header.php';
             .feat { font-size: 0.55rem !important; gap: 3px !important; }
             .btn-gradient-cart, .btn-outline-details { font-size: 0.72rem !important; padding: 0.5rem 0.6rem !important; }
         }
-        /* â”€â”€ Modal: fit mobile screen â”€â”€ */
+        /* ── Modal: fit mobile screen ── */
         @media (max-width: 576px) {
             .detail-image-wrap { height: 140px !important; }
             .detail-modal .modal-body { padding: 12px !important; }
@@ -883,37 +883,37 @@ include 'header.php';
             #detailProductPrice { font-size: 1.5rem !important; }
             .detail-feature-item { font-size: 0.8rem !important; }
         }
-        /* â”€â”€ Customer reviews section â”€â”€ */
+        /* ── Customer reviews section ── */
         @media (max-width: 576px) {
             .review-card-item { padding: 0.8rem !important; }
             .rating-distribution { padding: 1rem !important; }
         }
-        /* â”€â”€ FAQ section â”€â”€ */
+        /* ── FAQ section ── */
         @media (max-width: 576px) {
             .faq-accordion-final .accordion-button { font-size: 0.85rem !important; padding: 12px 14px !important; }
             .faq-accordion-final .accordion-body { font-size: 0.8rem !important; padding: 0 14px 14px !important; }
         }
-        /* â”€â”€ Why choose us / features section â”€â”€ */
+        /* ── Why choose us / features section ── */
         @media (max-width: 576px) {
             .feature-row-alt { padding: 0.6rem 0.8rem !important; }
             .feature-row-alt span { font-size: 0.8rem !important; }
         }
-        /* â”€â”€ Stats counter section â”€â”€ */
+        /* ── Stats counter section ── */
         @media (max-width: 576px) {
             .stat-number-alt { font-size: 1.8rem !important; }
             .stat-label-alt { font-size: 0.75rem !important; }
         }
-        /* â”€â”€ Product images that have inline width="50" â”€â”€ */
+        /* ── Product images that have inline width="50" ── */
         @media (max-width: 576px) {
             .table img[width="50"] { width: 28px !important; height: 28px !important; }
         }
-        /* â”€â”€ Navbar in product card pages â”€â”€ */
+        /* ── Navbar in product card pages ── */
         @media (max-width: 991px) {
             .section-title-head { font-size: 2rem !important; }
             .section-head { margin-bottom: 2rem !important; }
             .cards-premium-container { padding: 0 10px; }
         }
-        /* â”€â”€ Small desktop: squeeze 4 cards â”€â”€ */
+        /* ── Small desktop: squeeze 4 cards ── */
         @media (min-width: 992px) and (max-width: 1199.98px) {
             .cards-premium-container { max-width: 960px; }
             .card-title { font-size: 1.3rem; }
@@ -943,7 +943,7 @@ include 'header.php';
         <div class="section-head" data-aos="fade-up">
             <div class="section-badge"><i class="fas fa-crown"></i> Elite Marketplace</div>
             <h2 class="section-title-head"><em>Premium Social Accounts</em></h2>
-            <p class="section-sub-head"><em>Fresh, verified &amp; instantly delivered â€” trusted by 15k+ creators worldwide</em></p>
+            <p class="section-sub-head"><em>Fresh, verified &amp; instantly delivered — trusted by 15k+ creators worldwide</em></p>
         </div>
 
         <!-- Cards Grid -->
@@ -956,7 +956,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -5%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts">
+                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Outlook Accounts</em></h3>
@@ -972,7 +972,7 @@ include 'header.php';
                             <span class="discount-badge">-5%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock â€” <strong>245</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
@@ -997,7 +997,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -5%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts">
+                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Outlook Accounts</em></h3>
@@ -1013,7 +1013,7 @@ include 'header.php';
                             <span class="discount-badge">-16%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 100 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock â€” <strong>245</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
@@ -1039,7 +1039,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -12%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts">
+                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Outlook Accounts</em></h3>
@@ -1081,7 +1081,7 @@ include 'header.php';
                 <div class="attract-card">
                     <div class="badge-extra badge-best"><i class="fas fa-star"></i> -15%</div>
                     <div class="card-top-image">
-                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts">
+                        <img src=" ../Image/outlook.jpg" alt="Outlook Accounts" loading="lazy" decoding="async">
                     </div>
                     <div class="card-content">
                         <h3 class="card-title"><em>Outlook Accounts</em></h3>
@@ -1097,7 +1097,7 @@ include 'header.php';
                             <span class="discount-badge">-40%</span>
                             <span class="qty-badge"><i class="fas fa-database"></i> 500 Accounts</span>
                         </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock â€” <strong>245</strong> available</div>
+                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
                         <div class="features-mega">
                             <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
                             <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
@@ -1169,10 +1169,10 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/outlook.jpg" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/outlook.jpg" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
-                                <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> â˜…</span>
+                                <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
                                 <span class="badge" style="background:#B7A08B; color:#023b45; padding:0.4rem 1rem;"><i class="fas fa-comment me-1"></i> <span id="detailReviews">128</span> reviews</span>
                                 <span class="badge" style="background:#27ae60; color:white; padding:0.4rem 1rem;"><i class="fas fa-check-circle me-1"></i> In Stock</span>
                             </div>
@@ -1226,7 +1226,7 @@ include 'header.php';
             });
 
             // ============================
-            // PRODUCT DATA â€” Outlook only
+            // PRODUCT DATA — Outlook only
             // ============================
             const productData = {
                 gmail: {
@@ -1318,7 +1318,7 @@ include 'header.php';
                                 stars[i].className = 'fas fa-star';
                             }
                         }
-                        showToast('â­ You rated this product ' + index + ' stars! Thank you.');
+                        showToast('You rated this product ' + index + ' stars! Thank you.');
                     });
                 });
             });
@@ -1349,7 +1349,7 @@ include 'header.php';
             // ============================
             // ADD TO CART
             // ============================
-            // Inline add to cart â€” visual feedback only.
+            // Inline add to cart — visual feedback only.
             // Actual cart addition + counter update is handled by cart.js (event delegation).
             document.querySelectorAll('.addCartBtn').forEach(function(btn) {
                 btn.addEventListener('click', function(e) {
@@ -1363,7 +1363,7 @@ include 'header.php';
                     requestAnimationFrame(function() {
                         btn.classList.add('success');
                         btn.innerHTML = '<i class="fas fa-check"></i> <span class="cart-text">Added!</span>';
-                        showToast('ðŸ›’ ' + name + ' added to cart!');
+                        showToast('🛒 ' + name + ' added to cart!');
                     });
                     setTimeout(function() {
                         btn.classList.remove('success');
@@ -1406,7 +1406,7 @@ include 'header.php';
                     if (priceEl) modalProductPrice.textContent = priceEl.textContent.trim();
                     if (oldPriceEl) modalOldPrice.textContent = oldPriceEl.textContent.trim();
                     if (discountEl) modalDiscount.textContent = discountEl.textContent.trim();
-                    if (qtyEl) modalProductTitle.textContent = (titleEl ? titleEl.textContent.trim() : 'Package') + ' â€” ' + qtyEl.textContent.trim();
+                    if (qtyEl) modalProductTitle.textContent = (titleEl ? titleEl.textContent.trim() : 'Package') + ' — ' + qtyEl.textContent.trim();
                     if (stockEl) modalStock.textContent = stockEl.textContent.trim();
 
                     // Copy features from card to modal
@@ -1437,14 +1437,14 @@ include 'header.php';
                 });
             });
 
-            // Modal Add to Cart â€” calls server, updates counter
+            // Modal Add to Cart — calls server, updates counter
             document.getElementById('modalAddToCartBtn').addEventListener('click', function() {
                 const name = document.getElementById('detailProductName')?.textContent || '';
                 const priceText = document.getElementById('detailProductPrice')?.textContent || '0';
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)
@@ -1496,7 +1496,7 @@ include 'header.php';
                         const percent = max > 0 ? (countVal / max * 100) : 0;
                         barsHTML += `
                             <div class="distro-bar">
-                                <span class="distro-label">${i} â˜…</span>
+                                <span class="distro-label">${i} ★</span>
                                 <div class="bar-bg"><div class="bar-fill" style="width:${percent}%;"></div></div>
                                 <span class="distro-percent">${countVal}</span>
                             </div>
@@ -1520,7 +1520,7 @@ include 'header.php';
                                         <span style="color:#023b45; opacity:0.5; font-size:0.7rem;">${r.country}</span>
                                         <span style="color:#023b45; opacity:0.4; font-size:0.7rem; margin-left:auto;">${formattedDate}</span>
                                     </div>
-                                    <div class="text-warning mb-1">${'â˜…'.repeat(r.rating)}${'â˜†'.repeat(5 - r.rating)}</div>
+                                    <div class="text-warning mb-1">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
                                     <div style="color:#023b45; opacity:0.8; font-size:0.9rem;">${r.text}</div>
                                 </div>
                             </div>
@@ -1571,49 +1571,49 @@ include 'header.php';
         <div class="outlook-why-grid row g-4" data-aos="fade-up" data-aos-delay="100">
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">â­</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">⭐</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">High Quality Accounts</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">All accounts manually tested and verified</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">ðŸ“ž</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">📞</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Phone Verified</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">PVA accounts with real phone verification</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">âš¡</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">⚡</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Instant Delivery</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Receive accounts within minutes of ordering</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="250">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">ðŸ”’</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">🔒</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Secure Access</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Bank-level security for all accounts</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">ðŸ“¦</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">📦</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Bulk Orders</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">Volume discounts for large orders</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="350">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">ðŸ”„</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">🔄</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Fast Replacement</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">24-hour replacement guarantee</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
                 <div class="outlook-why-card" style="background:white; border-radius:20px; padding:1.8rem 1.2rem; text-align:center; transition:all 0.3s; border:1px solid rgba(2,59,69,0.04); box-shadow:0 4px 15px rgba(0,0,0,0.04); height:100%;">
-                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">ðŸ’¬</div>
+                    <div style="font-size:2.5rem; color:#023b45; margin-bottom:10px;">💬</div>
                     <h4 style="color:#023b45; font-weight:700; font-size:1.05rem;">Premium Support</h4>
                     <p style="color:rgba(2,59,69,0.6); font-size:0.85rem;">24/7 expert customer service</p>
                 </div>
@@ -1835,7 +1835,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United States</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Best Outlook accounts I've ever purchased. Quality outstanding and delivery was instant."</p>
                 </div>
             </div>
@@ -1848,7 +1848,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United Kingdom</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great service! The aged Outlook accounts work perfectly for my business needs."</p>
                 </div>
             </div>
@@ -1861,7 +1861,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Canada</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Excellent quality Outlook accounts. The support team is very responsive and helpful."</p>
                 </div>
             </div>
@@ -1874,7 +1874,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Spain</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Fast delivery and premium quality accounts. Perfect for my marketing campaigns."</p>
                 </div>
             </div>
@@ -1887,7 +1887,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Australia</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Highly recommended! The aged Outlook accounts have great reputation and work perfectly."</p>
                 </div>
             </div>
@@ -1900,7 +1900,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Singapore</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great value for money. The accounts are high quality and service is professional."</p>
                 </div>
             </div>
@@ -1913,7 +1913,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United States</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"The best Outlook account provider I've found. Quality is consistently excellent."</p>
                 </div>
             </div>
@@ -1926,7 +1926,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">United Kingdom</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Amazing service! They helped me with a bulk order and everything went smoothly."</p>
                 </div>
             </div>
@@ -1939,7 +1939,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">Mexico</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Excellent quality Outlook accounts. Will definitely order again for my business."</p>
                 </div>
             </div>
@@ -1952,7 +1952,7 @@ include 'header.php';
                             <div style="font-size:0.7rem; color:rgba(2,59,69,0.4);">UAE</div>
                         </div>
                     </div>
-                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">â˜…â˜…â˜…â˜…â˜…</div>
+                    <div style="color:#f5b042; font-size:0.8rem; letter-spacing:1px; margin-bottom:8px;">★★★★★</div>
                     <p style="font-size:0.9rem; color:rgba(2,59,69,0.75); line-height:1.6;">"Great Outlook accounts for business use. The support team is very professional."</p>
                 </div>
             </div>
@@ -1981,31 +1981,31 @@ include 'header.php';
         <div class="outlook-trust-grid row g-4" data-aos="fade-up" data-aos-delay="100">
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
                 <div class="outlook-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">ðŸ”’</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">🔒</div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Secure Transactions</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
                 <div class="outlook-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">âœ…</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">✅</div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Verified Quality</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
                 <div class="outlook-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">ðŸ›¡ï¸</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">🛡️</div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Customer Protection</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
                 <div class="outlook-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">â­</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">⭐</div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Trusted Service</div>
                 </div>
             </div>
             <div class="col-md-6 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
                 <div class="outlook-trust-card" style="background:white; border-radius:16px; padding:1.2rem; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.04); transition:all 0.3s; height:100%;">
-                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">âš¡</div>
+                    <div style="font-size:2.2rem; color:#023b45; margin-bottom:6px;">⚡</div>
                     <div style="font-weight:700; color:#023b45; font-size:0.85rem;">Fast Delivery</div>
                 </div>
             </div>
@@ -2282,7 +2282,7 @@ include 'header.php';
         }
     }
 
-    /* â”€â”€ Scrollbar fix: force hide overflow on hero and all children â”€â”€ */
+    /* ── Scrollbar fix: force hide overflow on hero and all children ── */
     html, body { overflow-x: hidden; width: 100%; max-width: 100%; }
     .outlook-hero-master-nexus,
     .outlook-hero-master-nexus * {
@@ -2438,7 +2438,7 @@ include 'header.php';
             });
         });
         
-        console.log('âœ… Premium Outlook Accounts Page loaded successfully.');
+        console.log('✅ Premium Outlook Accounts Page loaded successfully.');
     })();
 </script>
 <?php

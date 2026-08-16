@@ -8,6 +8,12 @@ require_once 'includes/db.php';
 require_once 'includes/permissions.php';
 require_role(2, 'contact-requests.php');
 
+if (!csrf_verify($_GET['token'] ?? null)) {
+    $_SESSION['error_message'] = 'Invalid security token. Please try again.';
+    header('Location: contact-requests.php');
+    exit;
+}
+
 $id     = (int)($_GET['id'] ?? 0);
 $status = $_GET['status'] ?? '';
 $from   = $_GET['from'] ?? 'list'; // 'details' or 'list' — for redirect

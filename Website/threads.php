@@ -1,35 +1,7 @@
 <?php
-
 include 'header.php';
 ?>
 <style>html, body { max-width: 100vw; overflow-x: hidden; }</style>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Buy Premium Threads Accounts | Verified & Bulk Threads Accounts</title>
-
-    <!-- Premium Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- GSAP & ScrollTrigger & CustomEase -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
-    
-    <!-- Three.js for 3D Background Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     
 <!-- =========================================================
    HERO SECTION
@@ -80,7 +52,7 @@ include 'header.php';
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800">
                 <!-- <div class="threads-hero-image-wrapper" style="background:white; border-radius:24px; padding:1.5rem; box-shadow:0 20px 50px rgba(0,0,0,0.08);">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='100' font-family='Inter' font-size='32' fill='%23023b45' font-weight='800'%3E%F0%9F%93%A7%20Threads%20Premium%3C/text%3E%3Ctext x='60' y='150' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EVerified%20%26%20Aged%20Threads%20Accounts%3C/text%3E%3Ctext x='60' y='190' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Phone%20Verified%20%7C%20Secure%20Login%3C/text%3E%3Ctext x='60' y='225' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Recovery%20Access%20%7C%20Bulk%20Available%3C/text%3E%3Ccircle cx='400' cy='110' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='385' y='122' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%A7%3C/text%3E%3C/svg%3E" alt="Premium Threads Accounts" style="width:100%; height:auto; display:block; border-radius:12px;">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23f5f0eb' rx='16'/%3E%3Ctext x='60' y='100' font-family='Inter' font-size='32' fill='%23023b45' font-weight='800'%3E%F0%9F%93%A7%20Threads%20Premium%3C/text%3E%3Ctext x='60' y='150' font-family='Inter' font-size='18' fill='%23023b45' opacity='0.8'%3EVerified%20%26%20Aged%20Threads%20Accounts%3C/text%3E%3Ctext x='60' y='190' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Phone%20Verified%20%7C%20Secure%20Login%3C/text%3E%3Ctext x='60' y='225' font-family='Inter' font-size='16' fill='%23023b45' opacity='0.7'%3E%E2%9C%94%EF%B8%8F%20Recovery%20Access%20%7C%20Bulk%20Available%3C/text%3E%3Ccircle cx='400' cy='110' r='50' fill='%23023b45' opacity='0.06'/%3E%3Ctext x='385' y='122' font-family='Inter' font-size='40' fill='%23023b45'%3E%F0%9F%93%A7%3C/text%3E%3C/svg%3E" alt="Premium Threads Accounts" style="width:100%; height:auto; display:block; border-radius:12px;" loading="lazy" decoding="async">
                 </div>
             </div> -->
         </div>
@@ -949,168 +921,11 @@ include 'header.php';
         <!-- Cards Grid -->
         <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4" id="productsGrid" data-aos="fade-up">
 
-            <!-- =========================================
-            CARD 1: GMAIL
-            ========================================= -->
-            <div class="col" data-product-id="threads">
-                <div class="attract-card">
-                    <div class="badge-extra badge-best"><i class="fas fa-star"></i> -5%</div>
-                    <div class="card-top-image">
-                        <img src=" ../Image/threads.png" alt="Threads Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Threads Accounts</em></h3>
-                        <p class="short-desc"><em>Premium Threads ready, aged profiles, instant access</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="threads"></div>
-                            <span class="rating-count" data-product="threads">(128 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>9</span>
-                            <span class="old-price">$16</span>
-                            <span class="discount-badge">-6%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 50 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Secure Login</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fast Delivery</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Quality</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> 24H Replacement</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Threads Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Threads Accounts"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- =========================================
-            CARD 2: FACEBOOK
-            ========================================= -->
-
-  <div class="col" data-product-id="threads">
-                <div class="attract-card">
-                    <div class="badge-extra badge-best"><i class="fas fa-star"></i> -5%</div>
-                    <div class="card-top-image">
-                        <img src=" ../Image/threads.png" alt="Threads Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Threads Accounts</em></h3>
-                        <p class="short-desc"><em>Premium Threads ready, aged profiles, instant access</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="threads"></div>
-                            <span class="rating-count" data-product="threads">(128 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>18</span>
-                            <span class="old-price">$30</span>
-                            <span class="discount-badge">-16%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 100 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Secure Login</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fast Delivery</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Quality</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> 24H Replacement</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Threads Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Threads Accounts"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- =========================================
-            CARD 3: INSTAGRAM
-            ========================================= -->
-  <div class="col" data-product-id="threads">
-                <div class="attract-card">
-                    <div class="badge-extra badge-best"><i class="fas fa-star"></i> -12%</div>
-                    <div class="card-top-image">
-                        <img src=" ../Image/threads.png" alt="Threads Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Threads Accounts</em></h3>
-                        <p class="short-desc"><em>Premium Threads ready, aged profiles, instant access</em></p>
-                        <h5><em>Fresh Account</em></h5>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="threads"></div>
-                            <span class="rating-count" data-product="threads">(128 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>54</span>
-                            <span class="old-price">$70</span>
-                            <span class="discount-badge">-22%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 300 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Secure Login</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fast Delivery</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Quality</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> 24H Replacement</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Threads Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Threads Accounts"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-           
-            <!-- =========================================
-            CARD 4: TWITTER X
-            ========================================= -->
-
-  <div class="col" data-product-id="threads">
-                <div class="attract-card">
-                    <div class="badge-extra badge-best"><i class="fas fa-star"></i> -15%</div>
-                    <div class="card-top-image">
-                        <img src=" ../Image/threads.png" alt="Threads Accounts">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title"><em>Threads Accounts</em></h3>
-                        <p class="short-desc"><em>Premium Threads ready, aged profiles, instant access</em></p>
-                        <div class="product-rating">
-                            <div class="star-rating" data-product="threads"></div>
-                            <span class="rating-count" data-product="threads">(128 reviews)</span>
-                        </div>
-                        <div class="price-modern">
-                            <span class="current-price"><span class="price-unit">$</span>90</span>
-                            <span class="old-price">$150</span>
-                            <span class="discount-badge">-31%</span>
-                            <span class="qty-badge"><i class="fas fa-database"></i> 500 Accounts</span>
-                        </div>
-                        <div class="stock-info"><i class="fas fa-check-circle in-stock"></i> In Stock — <strong>245</strong> available</div>
-                        <div class="features-mega">
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fresh Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Verified Accounts</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Secure Login</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> Fast Delivery</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> High Quality</div>
-                            <div class="feat"><i class="fas fa-check-circle"></i> 24H Replacement</div>
-                        </div>
-                        <div class="btn-group-premium">
-                            <button class="btn-outline-details detailBtn" data-name="Threads Accounts"><i class="fas fa-eye"></i> Details</button>
-                            <button class="btn-gradient-cart addCartBtn" data-name="Threads Accounts"><i class="fas fa-shopping-cart"></i> <span class="cart-text">Add to Cart</span><span class="spinner"></span></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <?php
+        require_once __DIR__ . '/../includes/product_renderer.php';
+        $page_products = get_products_by_page('threads');
+        echo render_product_grid($page_products);
+        ?>
 
         
 
@@ -1167,7 +982,7 @@ include 'header.php';
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="detail-image-wrap">
-                                <img id="detailProductImage" src="../Image/threads.png" alt="Product Detail">
+                                <img id="detailProductImage" src="../Image/threads.png" alt="Product Detail" loading="lazy" decoding="async">
                             </div>
                             <div class="mt-3 d-flex gap-3 flex-wrap">
                                 <span class="badge" style="background:#023b45; color:white; padding:0.4rem 1rem;"><i class="fas fa-star me-1"></i> <span id="detailRating">4.5</span> ★</span>
@@ -1441,7 +1256,7 @@ include 'header.php';
                 const productPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
                 if (!name || !productPrice || productPrice <= 0) { showToast('Invalid product data.', 'error'); return; }
                 const productId = 'modal_' + name.toLowerCase().replace(/\s+/g, '_');
-                fetch('/Gmail Website/ajax/add_to_cart.php', {
+                fetch('ajax/add_to_cart.php', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: 'id=' + encodeURIComponent(productId) + '&name=' + encodeURIComponent(name) + '&price=' + encodeURIComponent(productPrice)

@@ -1,7 +1,9 @@
 <?php
 require_once 'includes/auth.php';
 require_once 'includes/db.php';
+require_once 'includes/permissions.php';
 $page_title = 'Order Details';
+require_role(1);
 
 $order_id = $_GET['order_id'] ?? '';
 $stmt = $pdo->prepare("SELECT * FROM orders WHERE order_id = ?");
@@ -19,8 +21,8 @@ include 'includes/header.php';
 ?>
 <div class="card detail-card">
     <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
-        <h4 class="mb-0">Order #<?= $order['order_id'] ?></h4>
-        <span class="badge bg-<?= $order['order_status'] == 'Pending' ? 'warning' : ($order['order_status'] == 'Processing' ? 'info' : ($order['order_status'] == 'Completed' ? 'success' : 'danger')) ?>"><?= $order['order_status'] ?></span>
+        <h4 class="mb-0">Order #<?= htmlspecialchars($order['order_id']) ?></h4>
+        <span class="badge bg-<?= $order['order_status'] == 'Pending' ? 'warning' : ($order['order_status'] == 'Processing' ? 'info' : ($order['order_status'] == 'Completed' ? 'success' : 'danger')) ?>"><?= htmlspecialchars($order['order_status']) ?></span>
     </div>
     <div class="card-body">
         <div class="row">
@@ -31,7 +33,7 @@ include 'includes/header.php';
             </div>
             <div class="col-md-6">
                 <p><strong>Country:</strong> <?= htmlspecialchars($order['country'] ?? '') ?></p>
-                <p><strong>Address:</strong> <?= htmlspecialchars($order['address']) ?>, <?= $order['city'] ?></p>
+                <p><strong>Address:</strong> <?= htmlspecialchars($order['address']) ?>, <?= htmlspecialchars($order['city']) ?></p>
                 <p><strong>Total:</strong> $<?= number_format($order['total_amount'], 2) ?></p>
             </div>
         </div>

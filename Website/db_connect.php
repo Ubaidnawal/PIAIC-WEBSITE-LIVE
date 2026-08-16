@@ -1,10 +1,8 @@
 <?php
-
-$host = 'sql305.infinityfree.com';  
-$dbname = 'if0_42250501_gmail_website'; 
-$username = 'if0_42250501 '; 
-$password = 'EZPllsFUAvSTO'; 
-// =========================================================
+$host = "localhost";
+$dbname = "u552958037_gmail_website";
+$username = "u552958037_root";
+$password = "Asdf#6464";
 
 try {
     // Create PDO connection
